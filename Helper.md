@@ -31,6 +31,11 @@ More examples:
 | https://wordpress.org/themes/twentytwenty/ | twentytwenty |
 | https://wordpress.org/themes/vw-corporate-business/ | vw-corporate-business |
 
+
+
+![wp-packagist helper](https://raw.githubusercontent.com/wp-packagist/wp-packagist/master/screenshot/wp-pack-help.jpg)
+
+
 ## Show Docs in Web Browser
 
 For show full document of wp-packagist use:
