@@ -6,12 +6,14 @@ wp pack help
 
 You can type ID of request and press key.
 
-1. WordPress Versions List
-2. WordPress Languages List
-3. List Of TimeZone WordPress
-4. Get plugin information by slug.
-5. Get theme information by slug.
 
+| ID 	| desc    	|
+|------------------	|---------	|
+| 1           	| WordPress Versions Lists |
+| 2 | WordPress Languages List |
+| 3 | List Of TimeZone WordPress |
+| 4 | Get plugin information by slug |
+| 5 | Get theme information by slug |
 
 > What is plugin/theme slug? 
 
