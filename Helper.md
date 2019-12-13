@@ -1,3 +1,33 @@
+## Get Detail From WordPress API
+
+`
+wp pack help
+`
+
+You can type ID of request and press key.
+
+1. WordPress Versions List
+2. WordPress Languages List
+3. List Of TimeZone WordPress
+4. Get plugin information by slug.
+5. Get theme information by slug.
+
+> What is plugin/theme slug? 
+
+plugin/theme slug is the end part of the URL in WordPress Website.
+e.g. for getting information ACF Plugin https://wordpress.org/plugins/advanced-custom-fields/
+You must type only advanced-custom-fields.
+
+More examples:
+
+| plugin/theme URL 	| slug    	|
+|------------------	|---------	|
+| https://wordpress.org/plugins/wp-statistics/           	| wp-statistics |
+| https://wordpress.org/plugins/classic-editor/ | classic-editor |
+| https://wordpress.org/plugins/application-passwords/ | application-passwords |
+| https://wordpress.org/themes/twentytwenty/ | twentytwenty |
+| https://wordpress.org/themes/vw-corporate-business/ | vw-corporate-business |
+
 ## Show Docs in Web Browser
 
 For show full document of wp-packagist use:
