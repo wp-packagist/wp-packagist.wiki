@@ -20,7 +20,8 @@ List of argument:
 | table_prefix   	| Database table prefix.                         	| kh_                                            	| wp_              	| -                                              	|
 | locale         	| Wordpress language.                            	| fa_IR                                          	| en_US            	| -                                              	|
 | wp_content_dir 	| wp-content dir path.                           	| /public                                      	| `empty string`   	| -                                              	|
-| plugins_dir    	| plugins dir path.                              	| /wp-content/addOns                             	| `empty string`   	| -                                              	|
+| plugins_dir    	| plugins dir path.                              	| /wp-content/plugins/                           	| `empty string`   	| -                                              	|
 | uploads_dir    	| uploads dir path.                              	| /files                                    	| `empty string`   	| -                                              	|
 | themes_dir     	| themes dir path.                               	| /template                                     	| `empty string`   	| -                                              	|
 | multisite      	| install WordPress Multisite.                   	| y=Yes or n=No                                  	| n                	| -                                              	|
+
