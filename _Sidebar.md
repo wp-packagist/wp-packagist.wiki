@@ -1,8 +1,4 @@
-## Instalation
+## Table Of Content
 
-
-## Help
-
-### [Docs](https://github.com/wp-packagist/wp-packagist/wiki/Docs)
-
-#### 
+## [Init](https://github.com/wp-packagist/wp-packagist/wiki/Init)
+## [Helper](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
