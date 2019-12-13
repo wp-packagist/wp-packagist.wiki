@@ -3,6 +3,6 @@
 
 ## Help
 
-#### [Docs](https://github.com/wp-packagist/wp-packagist/wiki/Docs)
+### [Docs](https://github.com/wp-packagist/wp-packagist/wiki/Docs)
 
 #### 
