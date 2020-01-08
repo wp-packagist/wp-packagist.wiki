@@ -22,6 +22,13 @@ WordPress Package management file has a `JSON Structure` that includes the follo
   }
 ```
 
+| name 	| Required 	| Default value 	|
+|------	|----------	|---------------	|
+|   version   	|       true   	|           latest    	|
+|    locale  	|         false 	|         en_Us      	|
+|    network  	|         false 	|            false   	|
+
+
 ### version
 
 > The set version of WordPress.
@@ -47,11 +54,29 @@ If you want to install the custom version of WordPress, use the version of WordP
 "version": "5.1.4" 
 ```
 
-How to get the list of WordPress Version?
+##### How to get the list of WordPress Version?
 
 use `wp pack help` command. [read more](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
 
 
+### locale
 
+> The set of WordPress Locale.
+
+add WordPress Locale code in the parameter.
+
+```json
+"locale": "en_US"
+```
+
+for example, change WordPress language to Persian
+
+```json
+"locale": "fa_IR"
+```
+
+##### How to get the list of WordPress Locale?
+
+use `wp pack help` command. [read more](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
 
 
