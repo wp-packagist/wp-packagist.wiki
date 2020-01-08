@@ -3,14 +3,12 @@ WordPress Package management file has a `JSON Structure` that includes the follo
 | name     	| Description                                                                                                                   	|
 |----------	|-------------------------------------------------------------------------------------------------------------------------------	|
 | core     	| Basic value of WordPress Core include [WordPress version , language, MultiSite or non-Multisite, list of all blogs WordPress] 	|
-| config   	|  sdsdsdsd                                                                                                                             	|
+| config   	|  sdsdsdsd   - Require Yes                                                                                                                           	|
 | dir      	|   dsd                                                                                                                            	|
 | mysql    	|    dsd                                                                                                                           	|
 | plugins  	|   dsd                                                                                                                            	|
 | themes   	|   dsds                                                                                                                            	|
 | commands 	|  dsdsd                                                                                                                             	|
-
-
 
 ## Core
 
@@ -22,11 +20,11 @@ WordPress Package management file has a `JSON Structure` that includes the follo
   }
 ```
 
-| name 	| Required 	| Default value 	|
+| name 	| Require 	| Default value 	|
 |------	|----------	|---------------	|
-|   version   	|       true   	|           latest    	|
-|    locale  	|         false 	|         en_Us      	|
-|    network  	|         false 	|            false   	|
+|   version   	|       Yes   	|           latest    	|
+|    locale  	|         - 	|         en_Us      	|
+|    network  	|         - 	|            false   	|
 
 
 ### version
@@ -62,7 +60,7 @@ use `wp pack help` command. [read more](https://github.com/wp-packagist/wp-packa
 
 > The set of WordPress Locale.
 
-add WordPress Locale code in the parameter.
+Add WordPress Locale code in the parameter.
 
 ```json
 "locale": "en_US"
@@ -77,5 +75,36 @@ for example, change WordPress language to Persian
 ##### How to get the list of WordPress Locale?
 
 use `wp pack help` command. [read more](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
+
+
+### network
+
+> Determine that you want to install/update WordPress single site or Multisite.
+
+#### WordPress single Site
+
+If you want to install/update a WordPress single site, only set `false` in the parameter.
+
+```json
+"network": false,
+```
+
+#### WordPress MultiSite
+
+WordPress Multisite use this structure for the `network` parameter.
+
+```json
+"network": {
+  "subdomain": true,
+  "sites": [
+    {
+     "slug": "/arabic",
+     "title": "My Arabic site title",
+     "email": "email@site.com",
+     "public": true
+    }
+   ]
+}
+```
 
 
