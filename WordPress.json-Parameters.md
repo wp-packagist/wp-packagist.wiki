@@ -2,7 +2,7 @@ WordPress Package management file has a `JSON Structure` that includes the follo
 
 | name     	| Description                                                                                                                   	|
 |----------	|-------------------------------------------------------------------------------------------------------------------------------	|
-| core     	| Basic value of WordPress Core include [WordPress version , language, MultiSite or non-Multisite, list of all blogs WordPress] 	|
+| core     	| WordPress Core Config, include WordPress version, language, MultiSite or non-Multisite, list of all blogs WordPress (Required) 	|
 | config   	|  sdsdsdsd   - Require Yes                                                                                                                           	|
 | dir      	|   dsd                                                                                                                            	|
 | mysql    	|    dsd                                                                                                                           	|
