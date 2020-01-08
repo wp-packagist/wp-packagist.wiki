@@ -98,7 +98,7 @@ WordPress Multisite use this structure for the `network` parameter.
   "subdomain": true,
   "sites": [
     {
-     "slug": "/arabic",
+     "slug": "arabic",
      "title": "My Arabic site title",
      "email": "email@site.com",
      "public": true
@@ -107,4 +107,42 @@ WordPress Multisite use this structure for the `network` parameter.
 }
 ```
 
+##### SubDomain
+
+The subdomain is a `boolean value`.
+if you want to create a multisite in WordPress with subdomain URL e.g. `slug.domain.com` set true. otherwise use `false` value if you want to create a URL with slash e.g. `domain.com/slug`;
+
+##### Sites
+
+sites parameter is a `Multidimensional Arrays` that contain the list of blogs in WordPress multisite.
+
+| name   	| Description                                                                   	|
+|--------	|-------------------------------------------------------------------------------	|
+| slug   	| The slug of URL this blog                                                     	|
+| public 	| set true if you want to create a `public` blog or set false for creating `private` blog 	|
+| title  	| The blog title                                                                	|
+| email  	| the blog admin email                                                          	|
+
+
+For example, we want to create two blogs in WordPress multisite without subdomain URL structure:
+
+```json
+"network": {
+ "subdomain": false,
+ "sites": [
+  {
+   "slug": "video",
+   "title": "My Video site title",
+   "email": "video@site.com",
+   "public": true
+  },
+  {
+   "slug": "book",
+   "title": "My Book site title",
+   "email": "book@site.com",
+   "public": false
+  },
+ ]
+}
+```
 
