@@ -141,7 +141,7 @@ For example, we want to create two blogs in WordPress multisite without subdomai
    "title": "My Book site title",
    "email": "book@site.com",
    "public": false
-  },
+  }
  ]
 }
 ```
