@@ -41,14 +41,14 @@ If you want to install the last version of WordPress, use `master` or `latest` o
 #### Nightly Version
 If you want to install the nightly version of WordPress, use `nightly` value for the version parameter.
 
-```json
+```yaml
 "version": "nightly" 
 ```
 
 #### Custom Version
 If you want to install the custom version of WordPress, use the version of WordPress value for the version parameter.
 
-```json
+```yaml
 "version": "5.1.4" 
 ```
 
@@ -62,13 +62,13 @@ use `wp pack help` command. [read more](https://github.com/wp-packagist/wp-packa
 
 Add WordPress Locale code in the parameter.
 
-```json
+```yaml
 "locale": "en_US"
 ```
 
 for example, change WordPress language to Persian
 
-```json
+```yaml
 "locale": "fa_IR"
 ```
 
@@ -85,7 +85,7 @@ use `wp pack help` command. [read more](https://github.com/wp-packagist/wp-packa
 
 If you want to install/update a WordPress single site, only set `false` in the parameter.
 
-```json
+```yaml
 "network": false,
 ```
 
@@ -93,7 +93,7 @@ If you want to install/update a WordPress single site, only set `false` in the p
 
 WordPress Multisite use this structure for the `network` parameter.
 
-```json
+```yaml
 "network": {
   "subdomain": true,
   "sites": [
