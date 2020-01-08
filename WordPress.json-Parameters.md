@@ -58,7 +58,6 @@ If you want to install the custom version of WordPress, use the version of WordP
 
 use `wp pack help` command. [read more](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
 
-
 ### locale
 
 > The set of WordPress Locale.
