@@ -12,7 +12,7 @@ WordPress Package management file has a `JSON Structure` that includes the follo
 
 ## Core
 
-```json
+```yaml
 "core": {
     "version": "latest",
     "locale": "en_US",
@@ -34,7 +34,7 @@ WordPress Package management file has a `JSON Structure` that includes the follo
 #### Last Version
 If you want to install the last version of WordPress, use `master` or `latest` or `last` or `*` value for the version parameter.
 
-```json
+```yaml
 "version": "master" 
 ```
 
@@ -126,7 +126,7 @@ sites parameter is a `Multidimensional Arrays` that contain the list of blogs in
 
 For example, we want to create two blogs in WordPress multisite without subdomain URL structure:
 
-```json
+```yaml
 "network": {
  "subdomain": false,
  "sites": [
