@@ -3,7 +3,7 @@ WordPress Package management file has a `JSON Structure` that includes the follo
 | name     	| Description                                                                                                                   	|
 |----------	|-------------------------------------------------------------------------------------------------------------------------------	|
 | [core](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#core)     	| WordPress Core Config, include WordPress version, language, MultiSite or non-Multisite, list of all blogs WordPress (Required) 	|
-| config   	|  WordPress Site Options, include Site Title and URL, Information of admin account, List of WordPress User, Constant in the wp-config.php file, WordPress options table, WordPress Cookie prefix, set the custom config for WordPress REST-API, WordPress timezone, Active WordPress theme name, WordPress Permalink structure   - (Required)                                                                                                                           	|
+| config   	|  WordPress Site Options, include Site Title and URL, Information of admin account, List of WordPress User, Constant in the wp-config.php file, WordPress options table, WordPress Cookie prefix, WordPress REST-API, WordPress timezone, Active WordPress theme name, WordPress Permalink structure (Required)                                                                                                                           	|
 | dir      	|   dsd                                                                                                                            	|
 | mysql    	|    dsd                                                                                                                           	|
 | plugins  	|   dsd                                                                                                                            	|
@@ -144,5 +144,89 @@ For example, we want to create two blogs in WordPress multisite without subdomai
   }
  ]
 }
+```
+
+## config
+
+```yaml
+{
+  "config": {
+    "site": {
+      "title": "My Site Title",
+      "url": "http://site.com"
+    },
+    "theme": "wp-indigo",
+    "timezone": "Asia/Tehran",
+    "rest-api": {
+      "prefix": "api",
+      "disable": [
+        "wp/users/route"
+      ]
+    },
+    "cookie": "wpcookie_",
+    "constant": {
+      "WP_DEGUB": "true",
+      "CUSTOM_USER_TABLE": "$table_prefix.'my_users'"
+    },
+    "admin": {
+      "admin_user": "dd",
+      "admin_pass": "",
+      "admin_email": "",
+      "display_name": "",
+      "first_name": "",
+      "last_name": "",
+      "meta": {
+        "show_admin_bar_front": "false"
+      }
+    },
+    "users": [
+      {
+        "user_login": "dd",
+        "user_pass": "",
+        "user_email": "",
+        "display_name": "",
+        "first_name": "",
+        "last_name": ""
+      },
+      {
+        "user_login": "dd",
+        "user_pass": "df",
+        "user_email": "fd",
+        "role": "ostad",
+        "display_name": "fd",
+        "first_name": "fdf",
+        "last_name": "dfdf",
+        "meta": {
+          "show_welcome_panel": 0,
+          "show_admin_bar_front": "false",
+          "[table-prefix]cap": [
+            "administrator"
+          ]
+        }
+      }
+    ],
+    "options": {
+      "blogdescription": "this is a option table ordpress key option",
+      "[table-prefix]name": "value",
+      "my-plugin-opt": {
+        "opt_1": "value",
+        "opt_2": [
+          "dfd",
+          "fdsf"
+        ]
+      },
+      "time": {
+        "value": "sdsd",
+        "autoload": "yes"
+      }
+    },
+    "permalink": {
+      "common": "/%postname%/%second%/",
+      "category": "category",
+      "tag": "/tag/"
+    }
+  }
+}
+
 ```
 
