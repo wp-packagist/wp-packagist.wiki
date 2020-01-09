@@ -1,8 +1,8 @@
 ## Get Detail From WordPress API
 
-`
+```
 wp pack help
-`
+```
 
 You can type ID of request and press key.
 
@@ -38,8 +38,8 @@ More examples:
 
 For show full document of wp-packagist use:
 
-`
+```
 wp pack docs
-`
+```
 
 This command open documentation in the Web Browser. 
