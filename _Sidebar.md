@@ -7,6 +7,6 @@
 [wordpress.json Parameters](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters)
 
 - [Core](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#core)
-- Config
+- [Config](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#config)
 
 [Helper](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
