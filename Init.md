@@ -1,8 +1,8 @@
 Create WordPress Package File (wordpress.json):
 
-`
+```
 wp init
-`
+```
 
 List of argument:
 
