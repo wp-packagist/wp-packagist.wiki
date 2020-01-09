@@ -146,19 +146,16 @@ For example, we want to create two blogs in WordPress multisite without subdomai
 }
 ```
 
-## config
+## Config
 
 ```yaml
-{
-  "config": {
-    "site": {
-      "title": "My Site Title",
-      "url": "http://site.com"
-    },
-    "theme": "wp-indigo",
+"config": {
+    "url": "http://site.com",
+    "title": "My Site Title",
+    "theme": "twentyseventeen",
     "timezone": "Asia/Tehran",
     "rest-api": {
-      "prefix": "api",
+      "prefix": "wp-json",
       "disable": [
         "wp/users/route"
       ]
@@ -168,65 +165,52 @@ For example, we want to create two blogs in WordPress multisite without subdomai
       "WP_DEGUB": "true",
       "CUSTOM_USER_TABLE": "$table_prefix.'my_users'"
     },
-    "admin": {
-      "admin_user": "dd",
-      "admin_pass": "",
-      "admin_email": "",
-      "display_name": "",
-      "first_name": "",
-      "last_name": "",
-      "meta": {
-        "show_admin_bar_front": "false"
-      }
-    },
-    "users": [
-      {
-        "user_login": "dd",
-        "user_pass": "",
-        "user_email": "",
-        "display_name": "",
-        "first_name": "",
-        "last_name": ""
-      },
-      {
-        "user_login": "dd",
-        "user_pass": "df",
-        "user_email": "fd",
-        "role": "ostad",
-        "display_name": "fd",
-        "first_name": "fdf",
-        "last_name": "dfdf",
-        "meta": {
-          "show_welcome_panel": 0,
-          "show_admin_bar_front": "false",
-          "[table-prefix]cap": [
-            "administrator"
-          ]
-        }
-      }
-    ],
     "options": {
-      "blogdescription": "this is a option table ordpress key option",
+      "blogdescription": "WordPress site description",
       "[table-prefix]name": "value",
-      "my-plugin-opt": {
-        "opt_1": "value",
-        "opt_2": [
-          "dfd",
-          "fdsf"
-        ]
-      },
-      "time": {
-        "value": "sdsd",
+      "option_name": {
+        "value": "option_value",
         "autoload": "yes"
+      },
+      "my-plugin-option": {
+        "opt_key_1": "value",
+        "opt_key_2": [
+          "item_1",
+          "item_2"
+        ]
       }
     },
     "permalink": {
       "common": "/%postname%/%second%/",
       "category": "category",
       "tag": "/tag/"
-    }
-  }
+    },
+    "admin": {
+      "admin_user": "admin",
+      "admin_pass": "user_password",
+      "admin_email": "alain@site.com",
+      "first_name": "Alain",
+      "last_name": "Schlesser",
+      "display_name": "Alain Schlesser",
+      "meta": {
+        "show_admin_bar_front": "false"
+      }
+    },
+    "users": [
+      {
+        "user_login": "daniel",
+        "user_pass": "user_password",
+        "user_email": "daniel@site.com",
+        "role": "subscriber",
+        "first_name": "Daniel",
+        "last_name": "Bachhuber",
+        "display_name": "Daniel Bachhuber",
+        "meta": {
+          "show_welcome_panel": 0,
+          "show_admin_bar_front": "false"
+        }
+      }
+    ]
 }
-
 ```
 
