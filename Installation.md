@@ -4,7 +4,7 @@ First, install wp-cli-global package:
 wp package install wp-packagist/wp-cli-global-config-command
 `
 
-Then install this package with:
+Then install the WordPress Package Management with:
 
 `
 wp package install wp-packagist/wp-packagist
