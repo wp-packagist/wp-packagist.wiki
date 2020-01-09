@@ -4,7 +4,7 @@
 
 [Init](https://github.com/wp-packagist/wp-packagist/wiki/Init)
 
-[wordpress.json Parameters](https://github.com/wp-packagist/wp-packagist/wiki/Parameters)
+[wordpress.json Parameters](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters)
 
 - [Core](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#core)
 - Config
