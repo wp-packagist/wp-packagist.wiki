@@ -237,3 +237,16 @@ Set the active theme in WordPress. value is the theme's directory name.
 ```yaml
 "theme": "twentynineteen"
 ```
+
+### timezone
+
+Set the WordPress timezone.
+
+```yaml
+"timezone": "America/New_York"
+```
+
+##### How to get the list of WordPress timezone?
+
+use `wp pack help` command. [read more](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
+
