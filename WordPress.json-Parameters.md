@@ -66,7 +66,7 @@ Add WordPress Locale code in the parameter.
 "locale": "en_US"
 ```
 
-for example, change WordPress language to Persian
+For example, change WordPress language to Persian
 
 ```yaml
 "locale": "fa_IR"
@@ -157,7 +157,7 @@ For example, we want to create two blogs in WordPress multisite without subdomai
     "rest-api": {
       "prefix": "wp-json",
       "disable": [
-        "wp/users/route"
+        "wp/v2/users"
       ]
     },
     "cookie": "wpcookie_",
@@ -250,3 +250,41 @@ Set the WordPress timezone.
 
 use `wp pack help` command. [read more](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
 
+### REST API
+
+> WordPress REST API Configuration.
+
+If you want to disable WordPress REST API at all, only set `false` for the value.
+
+```yaml
+"rest-api": false
+```
+
+If you want to change the WordPress REST API prefix URL, use `prefix` parameter. for example, we change WordPress REST API URL from `http://site.com/wp-json/` to `http://site.com/api/`.
+
+```yaml
+"rest-api": {
+      "prefix": "api"
+    }
+```
+
+If you want to disable all default endpoint in WordPress REST API:
+
+```yaml
+"rest-api": {
+      "prefix": "wp-json",
+      "disable": "default"
+    }
+```
+
+If you want to disable the custom list endpoint in WordPress REST API:
+
+```yaml
+"rest-api": {
+      "prefix": "wp-json",
+      "disable": [
+        "wp/v2/users",
+        "wp/v2/media"
+      ]
+    }
+```
