@@ -214,3 +214,26 @@ For example, we want to create two blogs in WordPress multisite without subdomai
 }
 ```
 
+### url
+
+WordPress Site URL with the protocol e.g. `https://site.com` or `http://localhost/wp`.
+
+```yaml
+"url": "http://site.com"
+```
+
+### title
+
+WordPress Site title.
+
+```yaml
+"title": "my site title"
+```
+
+### theme
+
+Set the active theme in WordPress. value is the theme's directory name.
+
+```yaml
+"theme": "twentynineteen"
+```
