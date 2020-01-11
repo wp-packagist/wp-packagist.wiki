@@ -379,5 +379,29 @@ If you want to add/update the WordPress option with serializing values. WordPres
     }
 ```
 
+### Permalink
+
+ > You can set the Custom Permalink structure in WordPress.
+
+```yaml
+ "permalink": {
+      "common": "/%year%/%postname%/",
+      "category": "categody_base",
+      "tag": "/tag/"
+    }
+```
+
+#### common
+
+You can set Common Settings for WordPress Permalink.list of all Structure tag in WordPress by default: https://wordpress.org/support/article/using-permalinks/#structure-tags
+
+For example: `/%year%/%monthnum%/%postname%/`
+
+#### category and tag
+
+You can set the category or tag base Permalink structure in WordPress that are prefixes used in URLs for category and tag archives.
+Show example from WordPress Reference: https://wordpress.org/support/article/using-permalinks/#category-base-and-tag-base
+
+
 
 
