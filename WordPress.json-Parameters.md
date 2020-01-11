@@ -452,7 +452,7 @@ users parameter is a `Multidimensional Arrays` that contain the list of users in
 | user_login   	| username                                                     	|
 | user_pass 	| User password (if you don,t set this parameter, WordPress package management uses global parameter.)	|
 | user_email  	| User email                                                                	|
-| role  	| User role (if you don,t set this parameter, WordPress package management uses `default_user_role` global parameter.)                                                          	|
+| role  	| User role slug, [show WordPress role list](https://wordpress.org/support/article/roles-and-capabilities/#summary-of-roles) (if you don,t set this parameter, WordPress package management uses `default_user_role` global parameter)                                                          	|
 | first_name  	| User First name meta                                                          	|
 | last_name  	| User Last name meta                                                          	|
 | display_name  	| user display name                                                          	|
