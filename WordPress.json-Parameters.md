@@ -4,7 +4,7 @@ WordPress Package management file has a `JSON Structure` that includes the follo
 |----------	|-------------------------------------------------------------------------------------------------------------------------------	|
 | [core](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#core)     	| WordPress Core Config, include WordPress version, language, MultiSite or non-Multisite, list of all blogs WordPress (Required) 	|
 | [config](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#config)   	|  WordPress Site Options, include WordPress site URL and title, Information of admin account, List of WordPress User, Constant in the wp-config.php file, WordPress options table, WordPress Cookie prefix, WordPress REST-API, WordPress timezone, Active WordPress theme name, WordPress Permalink structure (Required)                                                                                                                           	|
-| dir      	|   dsd                                                                                                                            	|
+| [dir](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#dir)      	|   Change wp-content, themes, plugins, uploads WordPress directory path.                                                                                                                             	|
 | mysql    	|    dsd                                                                                                                           	|
 | plugins  	|   dsd                                                                                                                            	|
 | themes   	|   dsds                                                                                                                            	|
@@ -487,4 +487,50 @@ If we want to create two users:
 
 ## Dir
 
-dfdsf
+> Change wp-content, themes, plugins, uploads WordPress directory path.
+
+```yaml
+"dir": {
+    "wp-content": "/public",
+    "plugins": "/addons",
+    "themes": "themes",
+    "uploads": "/file"
+}
+```
+
+If you want to change the only Folder name, do not put a slash character at the beginning of the name, e.g. for change the theme folder name in the wp-content directory:
+
+```yaml
+"dir": {
+    "themes": "template",
+}
+```
+
+The new path of the folder from `public_html/wp-content/themes` to `public_html/wp-content/template`.
+
+If you put the slash character, WordPress package management move directory according to the WordPress ROOT directory. e.g. we want to move the plugins folder in the Root directory and change the folder name to add-ons:
+
+```yaml
+"dir": {
+    "plugins": "/addons",
+}
+```
+
+The new path of the folder from `public_html/wp-content/plugins` to `public_html/addons`.
+
+You can use an unlimited slash for a custom path:
+
+```yaml
+"dir": {
+    "uploads": "/storage/file/wp",
+}
+```
+
+The new path of the folder from `public_html/wp-content/uploads` to `public_html/storage/file/wp`.
+
+
+
+
+
+
+
