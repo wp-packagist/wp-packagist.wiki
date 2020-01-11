@@ -443,5 +443,44 @@ meta parameter is an array contains user meta.
  }
 ```
 
+### User
 
+users parameter is a `Multidimensional Arrays` that contain the list of users in a WordPress site with the custom role.
 
+| name   	| Description                                                                   	|
+|--------	|-------------------------------------------------------------------------------	|
+| user_login   	| username                                                     	|
+| user_pass 	| User password (if you don,t set this parameter, WordPress package management uses global parameter.)	|
+| user_email  	| User email                                                                	|
+| role  	| User role (if you don,t set this parameter, WordPress package management uses `default_user_role` global parameter.)                                                          	|
+| first_name  	| User First name meta                                                          	|
+| last_name  	| User Last name meta                                                          	|
+| display_name  	| user display name                                                          	|
+| meta  	| meta parameter is an array contains user meta.                                                          	|
+
+If we want to create two users:
+
+```yaml
+"users": [
+      {
+        "user_login": "daniel",
+        "user_pass": "user_password",
+        "user_email": "daniel@site.com",
+        "role": "author",
+        "first_name": "Daniel",
+        "last_name": "Bachhuber",
+        "display_name": "Daniel Bachhuber",
+        "meta": {
+          "show_welcome_panel": 0,
+          "show_admin_bar_front": "false"
+        }
+      },
+      {
+        "user_login": "gary",
+        "user_email": "gary@site.com",
+        "first_name": "Gary",
+        "last_name": "Pendergast",
+        "display_name": "Gary Pendergast"
+      }
+  ]
+```
