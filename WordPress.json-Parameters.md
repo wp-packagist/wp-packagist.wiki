@@ -181,7 +181,7 @@ For example, we want to create two blogs in WordPress multisite without subdomai
       }
     },
     "permalink": {
-      "common": "/%postname%/%second%/",
+      "common": "/%year%/%postname%/",
       "category": "category",
       "tag": "/tag/"
     },
