@@ -351,4 +351,33 @@ If you want to add/update the WordPress option with custom autoload yes/no:
  }
 ```
 
+How to add/update an option that uses WordPress table prefix in the name? for example, if WordPress table prefix is `wp_` and we want to create option `wp_user_active` name:
+
+ ```yaml
+"options": {
+      "[table-prefix]user_active": "disable",
+      "[table-prefix]name": {
+        "value": "value",
+        "autoload": "no"
+      }
+    }
+```
+
+If you want to add/update the WordPress option with serializing values. WordPress Package management automatic convert array to serialized values:
+
+```yaml
+ "options": {
+      "my_option_name": {
+        "opt_key_1": "value",
+        "opt_key_2": [
+          "item_1",
+          "item_2"
+        ],
+        "opt_key_3": "value"
+      },
+      "blogdescription": "WordPress site description"
+    }
+```
+
+
 
