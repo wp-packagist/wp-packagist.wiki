@@ -402,6 +402,47 @@ For example: `/%year%/%monthnum%/%postname%/`
 You can set the category or tag base Permalink structure in WordPress that are prefixes used in URLs for category and tag archives.
 Show example from WordPress Reference: https://wordpress.org/support/article/using-permalinks/#category-base-and-tag-base
 
+### admin
+
+WordPress Admin User information.
+
+```yaml
+"admin": {
+      "admin_user": "admin",
+      "admin_pass": "user_password",
+      "admin_email": "alain@site.com",
+      "first_name": "Alain",
+      "last_name": "Schlesser",
+      "display_name": "Alain Schlesser",
+      "meta": {
+        "show_admin_bar_front": "false"
+      }
+    }
+```
+
+How to set admin_email or admin_pass without put in WordPress package Management for security?
+
+You can use the [global parameter](https://github.com/wp-packagist/wp-packagist/wiki/Global-parameter) in WordPress package management.
+
+#### admin meta
+
+meta parameter is an array contains user meta.
+
+```yaml
+"meta": {
+        "show_admin_bar_front": "false",
+        "[table-prefix]cap": [
+          "administrator"
+        ],
+        "meta_key_name": {
+          "key_1": "value",
+          "key_2": "value",
+          "key_3": ["one", "two"]
+        }
+      }
+```
+
+
 
 
 
