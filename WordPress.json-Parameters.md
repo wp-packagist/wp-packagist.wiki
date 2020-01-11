@@ -288,3 +288,13 @@ If you want to disable the custom list endpoint in WordPress REST API:
       ]
     }
 ```
+
+### cookie
+
+Set Prefix of the WordPress cookie. default is `wordpress`.
+
+> WordPress cookie defined in [wp_cookie_constants](https://developer.wordpress.org/reference/functions/wp_cookie_constants/) function.
+
+```yaml
+"cookie": "wpcookie_",
+```
