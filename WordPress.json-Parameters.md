@@ -440,7 +440,7 @@ meta parameter is an array contains user meta.
           "key_2": "value",
           "key_3": ["one", "two"]
         }
-      }
+ }
 ```
 
 
