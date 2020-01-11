@@ -298,3 +298,25 @@ Set Prefix of the WordPress cookie. default is `wordpress`.
 ```yaml
 "cookie": "wpcookie_",
 ```
+
+### constant
+
+Working with PHP constant in wp-config.php file.
+
+If you want to set a `boolean value` constant in wp-config.php file:
+
+```yaml
+"constant": {
+      "WP_DEGUB": "true",
+      "SCRIPT_DEBUG": "false"
+}
+```
+
+If you want to set a string value in wp-config.php file:
+
+```yaml
+"constant": {
+      "MY_CONSTANT_NAME": "'value'",
+      "CUSTOM_USER_TABLE": "$table_prefix.'my_users'"
+}
+```
