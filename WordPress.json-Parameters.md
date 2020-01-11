@@ -544,7 +544,8 @@ The new path of the folder from `public_html/wp-content/uploads` to `public_html
   }
 ```
 
-- All Parameter's key name is case insensitive. for example `DB_HOST` equivalent `db_host`.
+- All Parameter's key name is case insensitive. for example `db_host` equivalent `DB_HOST`.
+- WordPress Package management automatic creates a database with `db_name` value if is not exist.
 
 #### Security
 
