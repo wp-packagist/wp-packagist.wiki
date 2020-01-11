@@ -2,13 +2,13 @@ WordPress Package management file has a `JSON Structure` that includes the follo
 
 | name     	| Description                                                                                                                   	|
 |----------	|-------------------------------------------------------------------------------------------------------------------------------	|
-| [core](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#core)     	| WordPress Core Config, include WordPress version, language, MultiSite or non-Multisite, list of all blogs WordPress (Required) 	|
-| [config](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#config)   	|  WordPress Site Options, include WordPress site URL and title, Information of admin account, List of WordPress User, Constant in the wp-config.php file, WordPress options table, WordPress Cookie prefix, WordPress REST-API, WordPress timezone, Active WordPress theme name, WordPress Permalink structure (Required)                                                                                                                           	|
-| [dir](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#dir)      	|   Change wp-content, themes, plugins, uploads WordPress directory name or path.                                                                                                                             	|
-| mysql    	|    dsd                                                                                                                           	|
-| plugins  	|   dsd                                                                                                                            	|
-| themes   	|   dsds                                                                                                                            	|
-| commands 	|  dsdsd                                                                                                                             	|
+| [Core](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#core)     	| WordPress Core Config, include WordPress version, language, MultiSite or non-Multisite, list of all blogs WordPress (Required) 	|
+| [Config](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#config)   	|  WordPress Site Options, include WordPress site URL and title, Information of admin account, List of WordPress User, Constant in the wp-config.php file, WordPress options table, WordPress Cookie prefix, WordPress REST-API, WordPress timezone, Active WordPress theme name, WordPress Permalink structure (Required)                                                                                                                           	|
+| [Dir](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#dir)      	|   Change wp-content, themes, plugins, uploads WordPress directory name or path.                                                                                                                             	|
+| MySQL    	|    Configure WordPress Database Settings (Required)                                                                                                                       	|
+| Plugins  	|   dsd                                                                                                                            	|
+| Themes   	|   dsds                                                                                                                            	|
+| Commands 	|  dsdsd                                                                                                                             	|
 
 ## Core
 
@@ -527,6 +527,30 @@ You can use an unlimited slash for a custom path:
 ```
 
 The new path of the folder from `public_html/wp-content/uploads` to `public_html/storage/file/wp`.
+
+## MySQL
+
+> Configure WordPress Database Settings.
+
+```yaml
+"mysql": {
+    "db_host": "",
+    "db_user": "",
+    "db_password": "",
+    "db_name": "",
+    "db_charset": "utf8",
+    "db_collate": "",
+    "table_prefix": "wp_"
+  }
+```
+
+- All Parameter's key name is case insensitive. for example `DB_HOST` equivalent `db_host`.
+
+#### Security
+
+How to set a Database setting without put in WordPress package Management for security?
+
+You can use the [global parameter](https://github.com/wp-packagist/wp-packagist/wiki/Global-parameter) in WordPress package management.
 
 
 
