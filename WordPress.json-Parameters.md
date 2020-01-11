@@ -431,6 +431,7 @@ meta parameter is an array contains user meta.
 ```yaml
 "meta": {
         "show_admin_bar_front": "false",
+        "admin_color": "fresh",
         "[table-prefix]cap": [
           "administrator"
         ],
@@ -441,8 +442,6 @@ meta parameter is an array contains user meta.
         }
       }
 ```
-
-
 
 
 
