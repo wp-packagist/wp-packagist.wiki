@@ -303,7 +303,7 @@ Set Prefix of the WordPress cookie. default is `wordpress`.
 
 Working with PHP constant in wp-config.php file.
 
-If you want to set a `boolean value` constant in wp-config.php file:
+If you want to set a `boolean value` constant in the wp-config.php file:
 
 ```yaml
 "constant": {
@@ -312,7 +312,7 @@ If you want to set a `boolean value` constant in wp-config.php file:
 }
 ```
 
-If you want to set a string value in wp-config.php file:
+If you want to set a string value in the wp-config.php file:
 
 ```yaml
 "constant": {
@@ -320,3 +320,35 @@ If you want to set a string value in wp-config.php file:
       "CUSTOM_USER_TABLE": "$table_prefix.'my_users'"
 }
 ```
+
+### options
+
+Working with WordPress Options table.
+
+If you want to add/update the WordPress option with autoload=yes:
+
+```yaml
+"options": {
+      "blogdescription": "WordPress site description",
+      "posts_per_page": 14,
+      "date_format": "Y-m-d",
+      "my_new_option_name": "value"
+}
+```
+
+If you want to add/update the WordPress option with autoload=no:
+
+```yaml
+ "options": {
+      "option_name": {
+        "value": "option_value",
+        "autoload": "no"
+      },
+      "blogdescription": {
+        "value": "WordPress site description",
+        "autoload": "yes"
+      }
+ }
+```
+
+
