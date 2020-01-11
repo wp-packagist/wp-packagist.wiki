@@ -8,5 +8,6 @@
 
 - [Core](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#core)
 - [Config](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#config)
+- [Dir](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#dir)
 
 [Helper](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
