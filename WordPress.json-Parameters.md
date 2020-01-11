@@ -4,7 +4,7 @@ WordPress Package management file has a `JSON Structure` that includes the follo
 |----------	|-------------------------------------------------------------------------------------------------------------------------------	|
 | [core](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#core)     	| WordPress Core Config, include WordPress version, language, MultiSite or non-Multisite, list of all blogs WordPress (Required) 	|
 | [config](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#config)   	|  WordPress Site Options, include WordPress site URL and title, Information of admin account, List of WordPress User, Constant in the wp-config.php file, WordPress options table, WordPress Cookie prefix, WordPress REST-API, WordPress timezone, Active WordPress theme name, WordPress Permalink structure (Required)                                                                                                                           	|
-| [dir](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#dir)      	|   Change wp-content, themes, plugins, uploads WordPress directory path.                                                                                                                             	|
+| [dir](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#dir)      	|   Change wp-content, themes, plugins, uploads WordPress directory name or path.                                                                                                                             	|
 | mysql    	|    dsd                                                                                                                           	|
 | plugins  	|   dsd                                                                                                                            	|
 | themes   	|   dsds                                                                                                                            	|
@@ -487,7 +487,7 @@ If we want to create two users:
 
 ## Dir
 
-> Change wp-content, themes, plugins, uploads WordPress directory path.
+> Change wp-content, themes, plugins, uploads WordPress directory name or path.
 
 ```yaml
 "dir": {
