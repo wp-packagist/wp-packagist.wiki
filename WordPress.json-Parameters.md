@@ -336,7 +336,7 @@ If you want to add/update the WordPress option with autoload=yes:
 }
 ```
 
-If you want to add/update the WordPress option with autoload=no:
+If you want to add/update the WordPress option with custom autoload yes/no:
 
 ```yaml
  "options": {
