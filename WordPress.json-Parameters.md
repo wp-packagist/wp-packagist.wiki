@@ -566,10 +566,10 @@ You can use the [global parameter](https://github.com/wp-packagist/wp-packagist/
       "version": "latest",
       "activate": false
     },
-    "my-plugin-slug": "http://site.com/plugin.zip",
+    "wp-statistics": "https://github.com/wp-statistics/wp-statistics/archive/12.6.12.zip",
     "plugin-slug": {
-      "url": "http://site.com/plugin/plugin-slug.zip",
-      "activate": true
+      "url": "https://site.com/plugin/name.zip",
+      "activate": false
     }
   }
 ```
