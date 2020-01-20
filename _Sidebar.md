@@ -12,5 +12,6 @@
 - [MySQL](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#mysql)
 - [Plugins](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#plugins)
 - [Themes](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#themes)
+- [Commands](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#commands)
 
 [Helper](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
