@@ -8,7 +8,7 @@ WordPress Package management file has a `JSON Structure` that includes the follo
 | [MySQL](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#mysql)    	|    Configure WordPress Database Settings (Required)                                                                                                                       	|
 | [Plugins](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#plugins)  	|   WordPress Plugins List                                                                                                                            	|
 | [Themes](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#themes)   	|   WordPress Themes List                                                                                                                            	|
-| Commands 	|  dsdsd                                                                                                                             	|
+| Commands 	|  Run your `wp-cli` command or global command in the platform when WordPress is installed completely.                                                                                                                             	|
 
 ## Core
 
@@ -671,3 +671,8 @@ The active theme defined in the `config` parameter at WordPress Package Manageme
 ```
 
 > You can use `wp pack help` command for getting information about any theme in the WordPress theme directory.[Read More](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
+
+## Commands
+
+> Run your `wp-cli` command or global command in the platform when WordPress is installed completely.
+
