@@ -14,4 +14,16 @@
 - [Themes](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#themes)
 - [Commands](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#commands)
 
+[Global Parameter](https://github.com/wp-packagist/wp-packagist/wiki/Global-parameter)
+
+[Examples](https://github.com/wp-packagist/wp-packagist/wiki/Examples)
+
+[Install Command](https://github.com/wp-packagist/wp-packagist/wiki/Install)
+
+[Run Command](https://github.com/wp-packagist/wp-packagist/wiki/run)
+
+[Uninstall Command](https://github.com/wp-packagist/wp-packagist/wiki/uninstall)
+
+[Security](https://github.com/wp-packagist/wp-packagist/wiki/Security)
+
 [Helper](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
