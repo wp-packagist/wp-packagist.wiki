@@ -574,7 +574,51 @@ You can use the [global parameter](https://github.com/wp-packagist/wp-packagist/
   }
 ```
 
+### Install plugin from WordPress Plugin Directory
 
+If you want to install the last version of a plugin in WordPress and activate automatically use:
 
+```yaml
+"plugins": {
+    "advanced-custom-fields": "latest"
+}
+```
 
+- `advanced-custom-fields` is the plugin slug in WordPress Plugin Directory.[what is plugin slug?](https://github.com/wp-packagist/wp-packagist/wiki/Helper#what-is-plugintheme-slug)
 
+- `latest` is a version of the Plugin.you can use `master` or `last` or `latest` or `*` word for install the last version of the plugin.
+
+If you want to install the Custom version of a plugin in WordPress and activate automatically use:
+
+```yaml
+"plugins": {
+    "woocommerce": "3.8.0"
+}
+```
+
+If you want to only install the plugin and not activate automatically:
+
+```yaml
+"plugins": {
+    "elementor": {
+      "version": "latest",
+      "activate": false
+    },
+    "wp-statistics": {
+      "version": "12.6.8",
+      "activate": true
+    }
+}
+```
+
+### Install plugin from Custom Zip Url
+
+```yaml
+"plugins": {
+    "wp-statistics": "https://github.com/wp-statistics/wp-statistics/archive/12.6.12.zip",
+    "easy-digital-downloads": {
+      "url": "https://github.com/easydigitaldownloads/easy-digital-downloads/archive/2.9.20.zip",
+      "activate": false
+    }
+}
+```
