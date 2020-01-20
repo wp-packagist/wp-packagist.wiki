@@ -6,7 +6,7 @@ WordPress Package management file has a `JSON Structure` that includes the follo
 | [Config](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#config)   	|  WordPress Site Options, include WordPress site URL and title, Information of admin account, List of WordPress User, Constant in the wp-config.php file, WordPress options table, WordPress Cookie prefix, WordPress REST-API, WordPress timezone, Active WordPress theme name, WordPress Permalink structure (Required)                                                                                                                           	|
 | [Dir](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#dir)      	|   Change wp-content, themes, plugins, uploads WordPress directory name or path.                                                                                                                             	|
 | [MySQL](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#mysql)    	|    Configure WordPress Database Settings (Required)                                                                                                                       	|
-| Plugins  	|   dsd                                                                                                                            	|
+| Plugins  	|   WordPress Plugins List                                                                                                                            	|
 | Themes   	|   dsds                                                                                                                            	|
 | Commands 	|  dsdsd                                                                                                                             	|
 
@@ -554,6 +554,25 @@ How to set a Database setting without put in WordPress package Management for se
 You can use the [global parameter](https://github.com/wp-packagist/wp-packagist/wiki/Global-parameter) in WordPress package management.
 
 
+## Plugins
+
+> WordPress plugins list.
+
+```yaml
+  "plugins": {
+    "advanced-custom-fields": "latest",
+    "woocommerce": "4.3.2",
+    "elementor": {
+      "version": "latest",
+      "activate": false
+    },
+    "my-plugin-slug": "http://site.com/plugin.zip",
+    "plugin-slug": {
+      "url": "http://site.com/plugin/plugin-slug.zip",
+      "activate": true
+    }
+  }
+```
 
 
 
