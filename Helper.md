@@ -15,7 +15,7 @@ You can type ID of request and press key.
 | 4 | Get plugin information by slug |
 | 5 | Get theme information by slug |
 
-> What is plugin/theme slug? 
+### What is plugin/theme Slug? 
 
 plugin/theme slug is the end part of the URL in WordPress Website.
 e.g. for getting information ACF Plugin https://wordpress.org/plugins/advanced-custom-fields/
