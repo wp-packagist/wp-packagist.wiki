@@ -1,8 +1,8 @@
 ## Table Of Content
 
-[Installation](https://github.com/wp-packagist/wp-packagist/wiki/Installation)
+[Install Package](https://github.com/wp-packagist/wp-packagist/wiki/Installation)
 
-[Init](https://github.com/wp-packagist/wp-packagist/wiki/Init)
+[Init Command](https://github.com/wp-packagist/wp-packagist/wiki/Init)
 
 [wordpress.json Parameters](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters)
 
