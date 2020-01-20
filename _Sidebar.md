@@ -10,5 +10,6 @@
 - [Config](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#config)
 - [Dir](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#dir)
 - [MySQL](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#mysql)
+- [Plugins](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#plugins)
 
 [Helper](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
