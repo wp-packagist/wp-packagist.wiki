@@ -1,3 +1,49 @@
+- [Structure](#structure)
+- [Core](#core)
+  * [version](#version)
+    + [Last Version](#last-version)
+    + [Nightly Version](#nightly-version)
+    + [Custom Version](#custom-version)
+      - [How to get the list of WordPress Version?](#how-to-get-the-list-of-wordpress-version-)
+  * [locale](#locale)
+      - [How to get the list of WordPress Locale?](#how-to-get-the-list-of-wordpress-locale-)
+  * [network](#network)
+    + [WordPress single Site](#wordpress-single-site)
+    + [WordPress MultiSite](#wordpress-multisite)
+      - [SubDomain](#subdomain)
+      - [Sites](#sites)
+- [Config](#config)
+  * [url](#url)
+  * [title](#title)
+  * [theme](#theme)
+  * [timezone](#timezone)
+      - [How to get the list of WordPress timezone?](#how-to-get-the-list-of-wordpress-timezone-)
+  * [REST API](#rest-api)
+  * [cookie](#cookie)
+  * [constant](#constant)
+  * [options](#options)
+  * [Permalink](#permalink)
+    + [common](#common)
+    + [category and tag](#category-and-tag)
+  * [admin](#admin)
+    + [admin meta](#admin-meta)
+  * [User](#user)
+- [Dir](#dir)
+- [MySQL](#mysql)
+    + [Security](#security)
+- [Plugins](#plugins)
+  * [Install plugin from WordPress Plugin Directory](#install-plugin-from-wordpress-plugin-directory)
+  * [Install plugin from Custom Zip Url](#install-plugin-from-custom-zip-url)
+- [Themes](#themes)
+  * [Install Theme from WordPress Theme Directory](#install-theme-from-wordpress-theme-directory)
+    + [How to active a theme after adding to WordPress?](#how-to-active-a-theme-after-adding-to-wordpress-)
+  * [Install theme from Custom Zip Url](#install-theme-from-custom-zip-url)
+- [Commands](#commands)
+  * [Run WP-CLI Command](#run-wp-cli-command)
+  * [Run Global Command in Platform](#run-global-command-in-platform)
+
+## Structure
+
 WordPress Package management file has a `JSON Structure` that includes the following sections:
 
 | name     	| Description                                                                                                                   	|
@@ -9,6 +55,7 @@ WordPress Package management file has a `JSON Structure` that includes the follo
 | [Plugins](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#plugins)  	|   WordPress Plugins List                                                                                                                            	|
 | [Themes](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#themes)   	|   WordPress Themes List                                                                                                                            	|
 | [Commands](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#commands) 	|  Run your `wp-cli` command or global command in the platform when WordPress is installed completely.                                                                                                                             	|
+
 
 ## Core
 
