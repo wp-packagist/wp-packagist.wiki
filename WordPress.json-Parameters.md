@@ -425,7 +425,7 @@ WordPress Admin User information.
 
 How to set admin_email or admin_pass without put in WordPress package Management for security?
 
-You can use the [global parameter](https://github.com/wp-packagist/wp-packagist/wiki/Global-parameter) in WordPress package management.
+You can use the [global parameters](https://github.com/wp-packagist/wp-packagist/wiki/Global-Parameters) in WordPress package management.
 
 #### admin meta
 
@@ -453,9 +453,9 @@ users parameter is a `Multidimensional Arrays` that contain the list of users in
 | name   	| Description                                                                   	|
 |--------	|-------------------------------------------------------------------------------	|
 | user_login   	| username                                                     	|
-| user_pass 	| User password (if you don,t set this parameter, WordPress package management uses global parameter.)	|
+| user_pass 	| User password (if you don,t set this parameter, WordPress package management uses global parameters.)	|
 | user_email  	| User email                                                                	|
-| role  	| User role slug, [show WordPress role list](https://wordpress.org/support/article/roles-and-capabilities/#summary-of-roles) (if you don,t set this parameter, WordPress package management uses `default_user_role` global parameter)                                                          	|
+| role  	| User role slug, [show WordPress role list](https://wordpress.org/support/article/roles-and-capabilities/#summary-of-roles) (if you don,t set this parameter, WordPress package management uses `default_user_role` global parameters)                                                          	|
 | first_name  	| User First name meta                                                          	|
 | last_name  	| User Last name meta                                                          	|
 | display_name  	| user display name                                                          	|
@@ -554,7 +554,7 @@ The new path of the folder from `public_html/wp-content/uploads` to `public_html
 
 How to set a Database setting without put in WordPress package Management for security?
 
-You can use the [global parameter](https://github.com/wp-packagist/wp-packagist/wiki/Global-parameter) in WordPress package management.
+You can use the [global parameters](https://github.com/wp-packagist/wp-packagist/wiki/Global-parameters) in WordPress package management.
 
 
 ## Plugins
