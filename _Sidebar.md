@@ -20,7 +20,7 @@
 
 [Install Command](https://github.com/wp-packagist/wp-packagist/wiki/Install)
 
-[Run Command](https://github.com/wp-packagist/wp-packagist/wiki/run)
+[Run Command](https://github.com/wp-packagist/wp-packagist/wiki/Run-Command)
 
 [Uninstall Command](https://github.com/wp-packagist/wp-packagist/wiki/uninstall)
 
