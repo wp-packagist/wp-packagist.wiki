@@ -1,6 +1,6 @@
 Create WordPress Package File (wordpress.json):
 
-```
+```console
 wp init
 ```
 
