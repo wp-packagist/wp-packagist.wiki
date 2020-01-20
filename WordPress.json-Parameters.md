@@ -7,7 +7,7 @@ WordPress Package management file has a `JSON Structure` that includes the follo
 | [Dir](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#dir)      	|   Change wp-content, themes, plugins, uploads WordPress directory name or path.                                                                                                                             	|
 | [MySQL](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#mysql)    	|    Configure WordPress Database Settings (Required)                                                                                                                       	|
 | [Plugins](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#plugins)  	|   WordPress Plugins List                                                                                                                            	|
-| Themes   	|   dsds                                                                                                                            	|
+| [Themes](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#themes)   	|   WordPress Themes List                                                                                                                            	|
 | Commands 	|  dsdsd                                                                                                                             	|
 
 ## Core
