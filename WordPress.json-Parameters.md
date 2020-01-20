@@ -637,3 +637,41 @@ If you want to only install the plugin and not activate automatically:
   }
 ```
 
+### Install Theme from WordPress Theme Directory
+
+If you want to add the last version of a theme in WordPress:
+
+```yaml
+"themes": {
+    "astra": "*"
+}
+```
+
+- `astra` is the theme slug in the WordPress Theme Directory.[what is theme slug?](https://github.com/wp-packagist/wp-packagist/wiki/Helper#what-is-plugintheme-slug)
+
+- `*` is a version of the theme.you can use `master` or `last` or `latest` or `*` word for adding the last version of the theme.
+
+If you want to add the Custom version of a theme in WordPress:
+
+```yaml
+"themes": {
+    "hello-elementor": "2.0.0"
+}
+```
+
+#### How to active a theme after adding to WordPress?
+The active theme defined in `config` parameter at WordPress Package Management.
+
+### Install plugin from Custom Zip Url
+
+```yaml
+"plugins": {
+    "wp-statistics": "https://github.com/wp-statistics/wp-statistics/archive/12.6.12.zip",
+    "plugin-slug": {
+      "url": "https://site.com/plugin-file.zip",
+      "activate": false
+    }
+}
+```
+
+> You can use `wp pack help` command for getting information about any plugin in WordPress Plugin directory.[Read More](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
