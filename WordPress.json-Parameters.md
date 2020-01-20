@@ -616,9 +616,24 @@ If you want to only install the plugin and not activate automatically:
 ```yaml
 "plugins": {
     "wp-statistics": "https://github.com/wp-statistics/wp-statistics/archive/12.6.12.zip",
-    "easy-digital-downloads": {
-      "url": "https://github.com/easydigitaldownloads/easy-digital-downloads/archive/2.9.20.zip",
+    "plugin-slug": {
+      "url": "https://site.com/plugin-file.zip",
       "activate": false
     }
 }
 ```
+
+> You can use `wp pack help` command for getting information about any plugin in WordPress Plugin directory.[Read More](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
+
+## Themes
+
+> WordPress themes list.
+
+```yaml
+ "themes": {
+    "astra": "*",
+    "hello-elementor": "2.0.0",
+    "sage": "https://github.com/roots/sage/archive/master.zip"
+  }
+```
+
