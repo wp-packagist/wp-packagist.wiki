@@ -676,3 +676,54 @@ The active theme defined in the `config` parameter at WordPress Package Manageme
 
 > Run your `wp-cli` command or global command in the platform when WordPress is installed completely.
 
+```yaml
+  "commands": {
+    "theme delete twentyfifteen": "wp-cli",
+    "plugin delete hello": "wp-cli",
+    "plugin delete akismet": "wp-cli",
+    "theme delete twentysixteen": "wp-cli",
+    "composer install": "wp-content/plugins/my-plugin-folder",
+    "npm install": [
+      "wp-content/themes/_s",
+      "wp-content/plugins/my-plugin-folder"
+    ]
+  }
+```
+
+> Notice: Commands run from top to bottom.
+
+### Run WP-CLI Command
+
+```yaml
+"commands": {
+    "theme delete twentyfifteen": "wp-cli"
+}
+```
+
+- You don't need to write prefix `wp` in command for example: `wp theme delete twentyfifteen`.
+
+### Run Global Command in Platform
+
+if you run a command in custom dir:
+
+```yaml
+"commands": {
+    "composer install": "wp-content/plugins/my-plugin-folder",
+}
+```
+
+After installing, WordPress package management run `composer install` command in the `wp-content/plugins/my-plugin-folder` path.
+
+You can also run a command in multiple dir:
+
+```yaml
+"commands": {
+     "npm install": [
+      "wp-content/themes/_s",
+      "wp-content/plugins/my-plugin-folder"
+    ]
+}
+```
+
+After installing, WordPress package management run `npm install` command in the `wp-content/themes/_s` and `wp-content/plugins/my-plugin-folder` dir.
+
