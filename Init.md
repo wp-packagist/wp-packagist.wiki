@@ -6,7 +6,7 @@ wp init
 
 List of argument:
 
-| Argument         	| Description                                    	| Example                                        	| Default Value    	| Use global config                              	|
+| Argument         	| Description                                    	| Example                                        	| Default Value    	| Use Global Config                              	|
 |------------------	|------------------------------------------------	|------------------------------------------------	|------------------	|------------------------------------------------	|
 | title          	| The title of the new site.                     	| My Site Title                                  	| blog             	| -                                              	|
 | url            	| The address of the new site.                   	| https://site.com or http://localhost/wordpress 	| -                	| -                                              	|
