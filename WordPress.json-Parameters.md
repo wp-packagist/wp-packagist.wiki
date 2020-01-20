@@ -8,7 +8,7 @@ WordPress Package management file has a `JSON Structure` that includes the follo
 | [MySQL](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#mysql)    	|    Configure WordPress Database Settings (Required)                                                                                                                       	|
 | [Plugins](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#plugins)  	|   WordPress Plugins List                                                                                                                            	|
 | [Themes](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#themes)   	|   WordPress Themes List                                                                                                                            	|
-| Commands 	|  Run your `wp-cli` command or global command in the platform when WordPress is installed completely.                                                                                                                             	|
+| [Commands](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#commands) 	|  Run your `wp-cli` command or global command in the platform when WordPress is installed completely.                                                                                                                             	|
 
 ## Core
 
