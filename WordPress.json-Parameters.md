@@ -681,10 +681,10 @@ The active theme defined in the `config` parameter at WordPress Package Manageme
 
 ```yaml
   "commands": {
-    "theme delete twentyfifteen": "wp-cli",
-    "plugin delete hello": "wp-cli",
-    "plugin delete akismet": "wp-cli",
-    "theme delete twentysixteen": "wp-cli",
+    "wp theme delete twentyfifteen": "wp-cli",
+    "wp plugin delete hello": "wp-cli",
+    "wp plugin delete akismet": "wp-cli",
+    "wp theme delete twentysixteen": "wp-cli",
     "composer install": "wp-content/plugins/my-plugin-folder",
     "npm install": [
       "wp-content/themes/_s",
@@ -699,11 +699,12 @@ The active theme defined in the `config` parameter at WordPress Package Manageme
 
 ```yaml
 "commands": {
-    "theme delete twentyfifteen": "wp-cli"
+    "wp theme delete twentyfifteen": "wp-cli"
 }
 ```
 
-- You don't need to write prefix `wp` in command for example: `wp theme delete twentyfifteen`.
+- You can set `wp-cli` or `wpcli` in value of parameter.
+- List of WP-CLI prefix command that accepts in WordPress Package Management `wp-cli.phar` , `wp` , `wordpress` `wpcli.phar` , `wp-cli`,  `wpcli`.
 
 ### Run Global Command in Platform
 
