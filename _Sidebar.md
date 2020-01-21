@@ -14,7 +14,7 @@
 - [Themes](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#themes)
 - [Commands](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#commands)
 
-[Global Parameter](https://github.com/wp-packagist/wp-packagist/wiki/Global-parameter)
+[Global Parameters](https://github.com/wp-packagist/wp-packagist/wiki/Global-parameters)
 
 [Examples](https://github.com/wp-packagist/wp-packagist/wiki/Examples)
 
