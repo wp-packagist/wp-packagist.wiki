@@ -8,7 +8,7 @@ wp install
 
 ## Force Database
 
-IF you want to remove exist database and create again automatically, use `--force` flag.
+IF you want to Remove all MySQL tables before installing and create again automatically, use `--force` flag.
 
 ```console
 wp install --force
