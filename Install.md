@@ -1,1 +1,19 @@
-install
+Install WordPress according to WordPress Package Management file `wordpress.json`.
+
+```console
+wp install
+```
+
+- WordPress Package management automatically creates your Database [DB_NAME] in the installing process.
+
+## Force Database
+
+IF you want to remove exist database and create again automatically, use `--force` flag.
+
+```console
+wp install --force
+```
+
+### Screenshot of Install command
+
+![wp-packagist install](https://raw.githubusercontent.com/wp-packagist/wp-packagist/master/screenshot/wp-install.jpg)
