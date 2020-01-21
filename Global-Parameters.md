@@ -2,8 +2,8 @@ By Global parameters, you can set values by default in the WordPress package man
 
 Global variables have two main advantages:
 1) Information security is maintained in the package. Because there are no values like the other password in the wordpress.json file.
-2) Avoid duplicating data for use in different packages. For example, you do not need to enter host values for each website you create with WordPress Package Management.
+2) Avoid duplicating data for use in different packages. For example, you do not need to enter `DB_HOST` values for each website you create with WordPress Package Management.
 
-## List Of Global Parameters in WordPress Package Management
+### List Of Global Parameters in WordPress Package Management
 
 
