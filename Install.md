@@ -6,7 +6,7 @@ wp install
 
 - WordPress Package management automatically creates your Database [DB_NAME] in the installing process.
 
-## Force Database
+## Rebuilding Database Tables
 
 IF you want to Remove all MySQL tables before installing and create again automatically, use `--force` flag.
 
