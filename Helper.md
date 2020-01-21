@@ -38,7 +38,7 @@ More examples:
 
 For show full document of wp-packagist use:
 
-```
+```console
 wp pack docs
 ```
 
