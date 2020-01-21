@@ -1,6 +1,6 @@
 ## Get Detail From WordPress API
 
-```
+```console
 wp pack help
 ```
 
