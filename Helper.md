@@ -87,5 +87,11 @@ If you want to remove without confirm:
 wp pack remove --force
 ```
 
+## Show Package File
 
+For Show information of current `wordpress.json` file:
+
+```console
+wp pack show
+```
 
