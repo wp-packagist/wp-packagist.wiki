@@ -39,7 +39,7 @@ More examples:
 For show full document of WordPress package management using:
 
 ```console
-wp pack docs
+wp pack doc
 ```
 
 This command open documentation in the Web Browser. 
