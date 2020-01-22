@@ -72,3 +72,20 @@ List of editor in windows platform:
 ```console
 wp pack edit --editor=atom
 ```
+
+## Remove WordPress Package File
+
+For remove `wordpress.json` file:
+
+```console
+wp pack remove
+```
+
+If you want to remove without confirm:
+
+```console
+wp pack remove --force
+```
+
+
+
