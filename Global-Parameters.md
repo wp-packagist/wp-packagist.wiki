@@ -22,6 +22,8 @@ Global variables have two main advantages:
 We are Using `wp-cli-global-config-command` Package for setting global Parameters in WordPress Package Management.
 [Read More](https://github.com/wp-packagist/wp-cli-global-config-command)
 
+Documention: https://github.com/wp-packagist/wp-cli-global-config-command
+
 For Example:
 
 ```console
