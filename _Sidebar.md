@@ -27,3 +27,10 @@
 [Security](https://github.com/wp-packagist/wp-packagist/wiki/Security)
 
 [Helper](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
+
+- [WordPress API](https://github.com/wp-packagist/wp-packagist/wiki/Helper#wordpress-api)
+- [Documentation](https://github.com/wp-packagist/wp-packagist/wiki/Helper#documentation)
+- [Lunch Editor](https://github.com/wp-packagist/wp-packagist/wiki/Helper#lunch-editor)
+- [Remove Package File](https://github.com/wp-packagist/wp-packagist/wiki/Helper#remove-wordpress-package-file)
+- [Validation](https://github.com/wp-packagist/wp-packagist/wiki/Helper#validation)
+- [Show Package](https://github.com/wp-packagist/wp-packagist/wiki/Helper#show-package-file)
