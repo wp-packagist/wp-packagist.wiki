@@ -34,7 +34,7 @@ More examples:
 
 ![wp-packagist helper](https://raw.githubusercontent.com/wp-packagist/wp-packagist/master/screenshot/wp-pack-help.jpg)
 
-## Show Docs in Browser
+## Documentation 
 
 For show full document of WordPress package management using:
 
