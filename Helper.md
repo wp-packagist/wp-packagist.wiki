@@ -64,7 +64,7 @@ Edit wordpress.json file in a specific editor in windows platform:
 wp pack edit --editor=notepad++
 ```
 
-List of Editor:
+List of editor in windows platform:
 - notepad++
 - atom
 - vscode
