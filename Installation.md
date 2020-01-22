@@ -1,10 +1,10 @@
-First, install wp-cli-global package:
+First, install `wp-cli-global-config` package:
 
 ```console
 wp package install wp-packagist/wp-cli-global-config-command
 ```
 
-Then install the WordPress Package Management with:
+Then install the WordPress Package Management:
 
 ```console
 wp package install wp-packagist/wp-packagist
