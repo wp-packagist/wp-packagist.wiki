@@ -1,4 +1,4 @@
-## Get Detail From WordPress API
+## WordPress API
 
 ```console
 wp pack help
