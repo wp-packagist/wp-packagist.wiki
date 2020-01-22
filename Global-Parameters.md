@@ -15,7 +15,7 @@ Global variables have two main advantages:
 | admin_email 	|       Set default email for Admin User in WordPress      	|
 | admin_pass  	|       Set default password for Admin User in WordPress      	|
 | admin_user  	|       Set default Username(user_login) for Admin User in WordPress      	|
-| user_pass   	|       Set default password for WordPress Users that defined in `user` parameters.      	|
+| user_pass   	|       Set default password for WordPress Users that defined in `users` parameters.      	|
 
 ### How To set global parameters value
 
