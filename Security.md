@@ -23,4 +23,4 @@ Also, you can go to the WordPress admin URL in the browser, in Permalink setting
 ### Hide sensitive values
 
 There are parameters in the `wordpress.json` File, that make our data more secure if it's hidden. For example `DB_PASSWORD` or `admin_pass` parameter.
-You can use the [global Parameters](https://github.com/wp-packagist/wp-packagist/wiki/Global-parameters) for the security of arg.
+You can use the [global Parameters](https://github.com/wp-packagist/wp-packagist/wiki/Global-parameters) for the security of args.
