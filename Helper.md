@@ -95,3 +95,12 @@ For Show information of current `wordpress.json` file:
 wp pack show
 ```
 
+## Validation
+
+For check validation of WordPress Package File:
+
+```console
+wp pack validate
+```
+
+This Command Check wordpress.json file syntax and Parameters values according to WordPress Package Management [Structure](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters).
