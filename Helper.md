@@ -43,3 +43,32 @@ wp pack docs
 ```
 
 This command open documentation in the Web Browser. 
+
+## Lunch editor
+
+Launch system editor to edit `wordpress.json` file:
+
+```console
+wp pack edit
+```
+
+Edit wordpress.json file in a specific editor in macOS/Linux:
+
+```console
+EDITOR=vim wp pack edit
+```
+
+Edit wordpress.json file in a specific editor in windows platform:
+
+```console
+wp pack edit --editor=notepad++
+```
+
+List of Editor:
+- notepad++
+- atom
+- vscode
+ 
+```console
+wp pack edit --editor=atom
+```
