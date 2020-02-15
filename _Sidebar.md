@@ -1,4 +1,4 @@
-## Table of Contents
+### Table of Contents
 
 [Install Package](https://github.com/wp-packagist/wp-packagist/wiki/Installation)
 
