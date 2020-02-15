@@ -4,7 +4,7 @@ Documentation:
 
 [Init Command](https://github.com/wp-packagist/wp-packagist/wiki/Init)
 
-[WordPress.json Parameters](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters)
+[JSON schema](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters)
 
 - [Core](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#core)
 - [Config](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#config)
