@@ -149,6 +149,8 @@ For example, we want to create two blogs in WordPress multisite without subdomai
 }
 ```
 
+- The list Of blog slug that reserved by WordPress core and cannot be used: `page`, `comments`, `blog`, `files`, `feed`.
+
 ## Config
 
 ```yaml
