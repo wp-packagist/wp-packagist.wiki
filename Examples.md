@@ -77,7 +77,7 @@
 {
     "core": {
         "version": "latest",
-        "locale": "en_Us",
+        "locale": "en_US",
         "network": false
     },
     "config": {
