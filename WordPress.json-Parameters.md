@@ -564,7 +564,7 @@ You can use the [global parameters](https://github.com/wp-packagist/wp-packagist
 ```yaml
   "plugins": {
     "advanced-custom-fields": "latest",
-    "woocommerce": "4.3.2",
+    "woocommerce": "3.9.0",
     "elementor": {
       "version": "latest",
       "activate": false
@@ -595,7 +595,7 @@ If you want to install the Custom version of a plugin in WordPress and activate 
 
 ```yaml
 "plugins": {
-    "woocommerce": "3.8.0"
+    "woocommerce": "3.9.0"
 }
 ```
 
