@@ -1,4 +1,4 @@
-### Basic
+## Basic
 
 ```yml
 {
@@ -29,7 +29,7 @@
 - WordPress Package management automatically creates your Database [DB_NAME] in the installing process, if not exist.
 - For Security Database password and admin user data, You can use [global parameters](https://github.com/wp-packagist/wp-packagist/wiki/Global-parameters) in WordPress Package Management.
 
-### Change Directory Structure With Custom Language and Permalink
+## Change Directory Structure With Custom Language and Permalink
 
 ```yml
 {
@@ -71,7 +71,7 @@
 }
 ```
 
-### Install Custom Plugins and Remove Default Plugin
+## Install Custom Plugins and Remove Default Plugin
 
 ```yml
 {
@@ -129,5 +129,69 @@
 }
 ```
 
+## Start Your Own Theme/Plugin Boilerplate for Developer
 
-
+```yml
+{
+    "core": {
+        "version": "latest",
+        "locale": "en_US",
+        "network": false
+    },
+    "config": {
+        "url": "http://site.com",
+        "title": "New WordPress Site",
+        "theme": "astra",
+        "admin": {
+            "admin_user": "admin",
+            "admin_email": "admin@site.com",
+            "admin_pass": "admin"
+        },
+        "users": [
+            {
+              "user_login": "daniel",
+              "user_pass": "daniel123",
+              "user_email": "daniel@site.com",
+              "role": "author",
+              "first_name": "Daniel",
+              "last_name": "Bachhuber",
+              "display_name": "Daniel Bachhuber",
+              "meta": {
+                "show_admin_bar_front": "false"
+              }
+            }
+        ],
+        "constant": {
+            "WP_DEGUB": "true",
+            "SCRIPT_DEBUG": "true"
+        },
+        "permalink": {
+            "common": "/%postname%/"
+        }
+    },
+    "mysql": {
+        "DB_HOST": "localhost",
+        "DB_USER": "root",
+        "DB_PASSWORD": "",
+        "DB_NAME": "wordpress",
+        "table_prefix": "wp_"
+    },
+    "plugins": {
+        "query-monitor": "latest",
+        "wp-plugin": {
+            "url": "https://github.com/mehrshaddarzi/wp-plugin/archive/master.zip",
+            "activate": false
+        }
+    },
+    "themes": {
+        "astra": "latest"
+    },
+    "commands": {
+        "composer install": "wp-content/plugins/wp-plugin",
+        "wp plugin delete hello": "wp-cli",
+        "wp plugin delete akismet": "wp-cli",
+        "wp theme delete twentynineteen": "wp-cli",
+        "wp theme delete twentytwenty": "wp-cli"
+    }
+}
+```
