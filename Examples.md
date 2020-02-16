@@ -86,7 +86,10 @@
         "admin": {
             "admin_user": "admin",
             "admin_email": "admin@site.com",
-            "admin_pass": "admin"
+            "admin_pass": "admin",
+            "meta": {
+                "show_admin_bar_front": "false"
+            }
         },
         "constant": {
             "WP_DEGUB": "true"
