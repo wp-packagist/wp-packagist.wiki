@@ -107,7 +107,7 @@
     },
     "plugins": {
         "advanced-custom-fields": "latest",
-        "woocommerce": "4.3.2",
+        "woocommerce": "3.9.0",
         "contact-form-7": "latest",
         "classic-editor": {
           "version": "latest",
