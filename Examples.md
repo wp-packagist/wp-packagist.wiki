@@ -71,3 +71,60 @@
 }
 ```
 
+### Install Custom Plugins and Remove Default Plugin
+
+```yml
+{
+    "core": {
+        "version": "latest",
+        "locale": "en_Us",
+        "network": false
+    },
+    "config": {
+        "url": "http://localhost/wp",
+        "title": "New WordPress Site",
+        "admin": {
+            "admin_user": "admin",
+            "admin_email": "admin@site.com",
+            "admin_pass": "admin"
+        },
+        "constant": {
+            "WP_DEGUB": "true"
+        },
+        "permalink": {
+            "common": "/%postname%/"
+        }
+    },
+    "dir": {
+        "plugins": "/extensions"
+    },
+    "mysql": {
+        "DB_HOST": "localhost",
+        "DB_USER": "root",
+        "DB_PASSWORD": "",
+        "DB_NAME": "wp",
+        "table_prefix": "wp_"
+    },
+    "plugins": {
+        "advanced-custom-fields": "latest",
+        "woocommerce": "4.3.2",
+        "contact-form-7": "latest",
+        "classic-editor": {
+          "version": "latest",
+          "activate": false
+        },
+        "wp-statistics": "https://github.com/wp-statistics/wp-statistics/archive/12.6.12.zip",
+        "redis-cache": {
+            "url": "https://github.com/tillkruss/redis-cache/archive/1.5.6.zip",
+            "activate": false
+        }
+    },
+    "commands": {
+        "wp plugin delete hello": "wp-cli",
+        "wp plugin delete akismet": "wp-cli"
+    }
+}
+```
+
+
+
