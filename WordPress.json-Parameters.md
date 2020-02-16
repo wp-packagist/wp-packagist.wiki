@@ -166,6 +166,7 @@ For example, we want to create two blogs in WordPress multisite without subdomai
       ]
     },
     "cookie": "wpcookie_",
+    "xml-rpc": false,
     "constant": {
       "WP_DEGUB": "true",
       "CUSTOM_USER_TABLE": "$table_prefix.'my_users'"
@@ -215,7 +216,8 @@ For example, we want to create two blogs in WordPress multisite without subdomai
           "show_admin_bar_front": "false"
         }
       }
-    ]
+    ],
+    "emoji": true
 }
 ```
 
@@ -302,6 +304,14 @@ Set Prefix of the WordPress cookie. default is `wordpress`.
 
 ```yaml
 "cookie": "wpcookie_",
+```
+
+### xml-rpc
+
+Enable/Disable XML-RPC in WordPress. This parameter is a boolean variable. default is `true`.
+
+```yaml
+"xml-rpc": false,
 ```
 
 ### constant
@@ -488,6 +498,14 @@ If we want to create two users:
         "display_name": "Gary Pendergast"
       }
   ]
+```
+
+### emoji
+
+Enable/Disable WordPress Emojis. This parameter is a boolean variable. default is `true`.
+
+```yaml
+"emoji": false,
 ```
 
 ## Dir
