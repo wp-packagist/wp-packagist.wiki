@@ -20,7 +20,7 @@
         "DB_HOST": "localhost",
         "DB_USER": "root",
         "DB_PASSWORD": "",
-        "DB_NAME": "database_name",
+        "DB_NAME": "wordpress",
         "table_prefix": "wp_"
     }
 }
@@ -39,7 +39,7 @@
         "network": false
     },
     "config": {
-        "url": "http://localhost/wp",
+        "url": "http://site.com",
         "title": "New WordPress Site",
         "timezone": "Asia/Tehran",
         "admin": {
@@ -81,7 +81,7 @@
         "network": false
     },
     "config": {
-        "url": "http://localhost/wp",
+        "url": "http://site.com",
         "title": "New WordPress Site",
         "admin": {
             "admin_user": "admin",
@@ -105,7 +105,7 @@
         "DB_HOST": "localhost",
         "DB_USER": "root",
         "DB_PASSWORD": "",
-        "DB_NAME": "wp",
+        "DB_NAME": "wordpress",
         "table_prefix": "wp_"
     },
     "plugins": {
