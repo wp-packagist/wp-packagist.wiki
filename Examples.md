@@ -195,3 +195,67 @@
     }
 }
 ```
+
+## Install WordPress Multisite Network
+
+```yml
+{
+    "core": {
+        "version": "latest",
+        "locale": "en_US",
+        "network": {
+            "subdomain": true,
+            "sites": [
+              {
+                "slug": "blog",
+                "public": true,
+                "email": "blog@site.com",
+                "title": "Video Blog"
+              },
+              {
+                "sLug": "news",
+                "public": false,
+                "email": "news@site.com",
+                "title": "News WebSite"
+              }
+            ]
+          }
+    },
+    "config": {
+        "url": "http://site.com",
+        "title": "New WordPress Site",
+        "admin": {
+            "admin_user": "admin",
+            "admin_email": "admin@site.com",
+            "admin_pass": "admin"
+        },
+        "users": [
+            {
+              "user_login": "daniel",
+              "user_pass": "daniel123",
+              "user_email": "daniel@site.com",
+              "role": "author",
+              "first_name": "Daniel",
+              "last_name": "Bachhuber",
+              "display_name": "Daniel Bachhuber",
+              "meta": {
+                "show_admin_bar_front": "false"
+              }
+            }
+        ]
+    },
+    "mysql": {
+        "DB_HOST": "localhost",
+        "DB_USER": "root",
+        "DB_PASSWORD": "",
+        "DB_NAME": "wordpress",
+        "table_prefix": "wp_"
+    },
+    "plugins": {
+        "contact-form-7": "latest"
+    },
+    "commands": {
+        "wp plugin delete hello": "wp-cli"
+    }
+}
+```
