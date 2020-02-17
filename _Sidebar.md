@@ -1,6 +1,6 @@
 Documentation:
 
-[Install Package](https://github.com/wp-packagist/wp-packagist/wiki/Installation)
+[Installation](https://github.com/wp-packagist/wp-packagist/wiki/Installation)
 
 [Init Command](https://github.com/wp-packagist/wp-packagist/wiki/Init)
 
