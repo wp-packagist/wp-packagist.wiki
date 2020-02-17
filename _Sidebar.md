@@ -24,6 +24,8 @@ Documentation:
 
 [Uninstall Command](https://github.com/wp-packagist/wp-packagist/wiki/uninstall)
 
+[Update Command](https://github.com/wp-packagist/wp-packagist/wiki/Update-Command)
+
 [Security](https://github.com/wp-packagist/wp-packagist/wiki/Security)
 
 [Helper](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
