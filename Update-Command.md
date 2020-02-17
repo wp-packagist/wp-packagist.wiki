@@ -23,25 +23,11 @@ Then run the command: `wp pack update`.
   <li>Core
     <ul>
     <li>version</li>
-    <li>locale</li>
-    <li>network</li>
     </ul>
   </li>
   <li>Config
     <ul>
     <li>url</li>
-    <li>title</li>
-    <li>theme</li>
-<li>timezone</li>
-<li>rest-api</li>
-<li>cookie</li>
-<li>xml-rpc</li>
-<li>constant</li>
-<li>options</li>
-<li>permalink</li>
-<li>admin</li>
-<li>users</li>
-<li>emoji</li>
     </ul>
   </li>
  <li>dir</li>
