@@ -28,8 +28,6 @@ Then run the command: `wp pack update`.
   </li>
   <li>Config
     <ul>
-    <li>admin</li>
-    <li>users</li>
     </ul>
   </li>
 </ul>
