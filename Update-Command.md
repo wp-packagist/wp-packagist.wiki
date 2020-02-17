@@ -23,6 +23,7 @@ Then run the command: `wp pack update`.
   <li>Core
     <ul>
     <li>version</li>
+    <li>locale</li>
     </ul>
   </li>
   <li>Config
