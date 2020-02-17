@@ -17,7 +17,7 @@ First, edit the language parameter:
 
 Then run the command: `wp pack update`.
 
-### List of parameters that are supported in the update command [v1.0.0]
+### List of parameters that are supported in the update command [v1.2.0]
 
 <ul>
   <li>Core
