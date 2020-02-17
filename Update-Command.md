@@ -28,13 +28,10 @@ Then run the command: `wp pack update`.
   </li>
   <li>Config
     <ul>
-    <li>url</li>
+    <li>admin</li>
+    <li>users</li>
     </ul>
   </li>
- <li>dir</li>
- <li>mysql</li>
- <li>plugins</li>
- <li>themes</li>
 </ul>
 
 
