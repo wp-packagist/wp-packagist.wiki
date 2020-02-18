@@ -32,7 +32,7 @@ Then run the command: `wp pack update`.
 <li>url ✖️</li>
 <li>title ✖️</li>
 <li>theme ✖️</li>
-<li>timezone ✖️</li>
+<li>timezone ✔</li>
 <li>rest-api ✔</li>
 <li>cookie ✖️</li>
 <li>xml-rpc ✔</li>
