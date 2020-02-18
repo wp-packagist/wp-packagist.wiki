@@ -39,7 +39,7 @@ Then run the command: `wp pack update`.
 <li>constant ✖️</li>
 <li>options ✖️</li>
 <li>permalink ✖️</li>
-<li>admin ✖️</li>
+<li>admin ✔</li>
 <li>users ✖️</li>
 <li>emoji ✔</li>
     </ul>
