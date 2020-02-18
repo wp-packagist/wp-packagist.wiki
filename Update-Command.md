@@ -41,7 +41,7 @@ Then run the command: `wp pack update`.
 <li>permalink ✖️</li>
 <li>admin ✖️</li>
 <li>users ✖️</li>
-<li>emoji ✖️</li>
+<li>emoji ✔</li>
     </ul>
   </li>
 <li>dir ✖️</li>
