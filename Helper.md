@@ -32,7 +32,7 @@ More examples:
 | https://wordpress.org/themes/vw-corporate-business/ | vw-corporate-business |
 
 
-![wp-packagist helper](https://raw.githubusercontent.com/wp-packagist/wp-packagist/master/screenshot/wp-pack-help.jpg)
+![wp-packagist helper](https://raw.githubusercontent.com/wp-packagist/wp-packagist/master/docs/wp-pack-help.jpg)
 
 ## Documentation 
 
