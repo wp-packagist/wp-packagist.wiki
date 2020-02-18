@@ -22,15 +22,34 @@ Then run the command: `wp pack update`.
 <ul>
   <li>Core
     <ul>
-    <li>version</li>
-    <li>locale</li>
+    <li>version ✔</li>
+    <li>locale ✔</li>
+    <li>network ✖️</li>
     </ul>
   </li>
   <li>Config
     <ul>
+<li>url ✖️</li>
+<li>title ✖️</li>
+<li>theme ✖️</li>
+<li>timezone ✖️</li>
+<li>rest-api ✖️</li>
+<li>cookie ✖️</li>
+<li>xml-rpc ✖️</li>
+<li>constant ✖️</li>
+<li>options ✖️</li>
+<li>permalink ✖️</li>
+<li>admin ✖️</li>
+<li>users ✖️</li>
+<li>emoji ✖️</li>
     </ul>
   </li>
+<li>dir ✖️</li>
+<li>mysql ✖️</li>
+<li>plugins ✖️</li>
+<li>themes ✖️</li>
 </ul>
 
-
 > 'commands' parameter in wordpress.json file will not run again after `wp pack update`.
+
+We are completing this list on this issue: https://github.com/wp-packagist/wp-packagist/issues/7
