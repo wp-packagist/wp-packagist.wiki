@@ -35,7 +35,7 @@ Then run the command: `wp pack update`.
 <li>timezone ✖️</li>
 <li>rest-api ✖️</li>
 <li>cookie ✖️</li>
-<li>xml-rpc ✖️</li>
+<li>xml-rpc ✔</li>
 <li>constant ✖️</li>
 <li>options ✖️</li>
 <li>permalink ✖️</li>
