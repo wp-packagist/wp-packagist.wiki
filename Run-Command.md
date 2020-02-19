@@ -6,6 +6,9 @@
 wp run
 ```
 
+> This command only run your WordPress site URL in the browser, if you want to serve with PHP use `wp server` command.
+
+
 #### Automatic login as the WordPress admin user and open /wp-admin/ in the browser.
 
 ```console
