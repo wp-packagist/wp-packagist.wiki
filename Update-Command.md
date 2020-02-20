@@ -36,7 +36,7 @@ Then run the command: `wp pack update`.
 <li>rest-api ✔</li>
 <li>cookie ✔</li>
 <li>xml-rpc ✔</li>
-<li>constant ✖️</li>
+<li>constant ✔</li>
 <li>options ✔</li>
 <li>permalink ✖️</li>
 <li>admin ✔</li>
