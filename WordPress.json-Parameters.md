@@ -541,16 +541,6 @@ If you put the slash character, WordPress package management move directory acco
 
 The new path of the folder from `public_html/wp-content/plugins` to `public_html/addons`.
 
-You can use an unlimited slash for a custom path:
-
-```yaml
-"dir": {
-    "uploads": "/storage/file/wp",
-}
-```
-
-The new path of the folder from `public_html/wp-content/uploads` to `public_html/storage/file/wp`.
-
 ## MySQL
 
 > Configure WordPress Database Settings.
