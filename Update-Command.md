@@ -44,7 +44,14 @@ Then run the command: `wp pack update`.
 <li>emoji ✔</li>
     </ul>
   </li>
-<li>dir ✖️</li>
+<li>dir 
+ <ul>
+<li>wp-content ✖️</li>
+<li>plugins ✖️</li>
+<li>themes ✔</li>
+<li>uploads ✖️</li>
+    </ul>
+</li>
 <li>mysql ✖️</li>
 <li>plugins ✖️</li>
 <li>themes ✖️</li>
