@@ -46,10 +46,10 @@ Then run the command: `wp pack update`.
   </li>
 <li>dir 
  <ul>
-<li>wp-content ✖️</li>
-<li>plugins ✖️</li>
+<li>wp-content ✔</li>
+<li>plugins ✔</li>
 <li>themes ✔</li>
-<li>uploads ✖️</li>
+<li>uploads ✔</li>
     </ul>
 </li>
 <li>mysql ✖️</li>
