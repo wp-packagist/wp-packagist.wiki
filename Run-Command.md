@@ -37,7 +37,7 @@ wp run admin --user_email=email@site.com
 > Login as a user with email=email@site.com in WordPress users table.
 
 
-### Open Custom URL of WordPress
+### Open Custom URL of WordPress in browser
 
 ```console
 wp run <slug>
