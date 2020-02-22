@@ -1,6 +1,6 @@
 > Open WordPress site in the browser.
 
-#### Open WordPress HomePage
+### Open WordPress HomePage
 
 ```console
 wp run
@@ -9,7 +9,7 @@ wp run
 > This command only run your WordPress site URL in the browser, if you want to serve with PHP use `wp server` command.
 
 
-#### Automatic login as the WordPress admin user and open /wp-admin/ in the browser.
+### Automatic login as the WordPress admin user and open /wp-admin/ in the browser.
 
 ```console
 wp run admin
@@ -37,7 +37,7 @@ wp run admin --user_email=email@site.com
 > Login as a user with email=email@site.com in WordPress users table.
 
 
-#### Open Custom URL of WordPress
+### Open Custom URL of WordPress
 
 ```console
 wp run <slug>
