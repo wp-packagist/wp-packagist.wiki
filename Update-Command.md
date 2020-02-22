@@ -54,10 +54,13 @@ Then run the command: `wp pack update`.
 </li>
 <li>mysql  
 <ul>
-<li>wp-content ✔</li>
-<li>plugins ✔</li>
-<li>themes ✔</li>
-<li>uploads ✔</li>
+<li>db_host ✔</li>
+<li>db_user ✔</li>
+<li>db_password ✔</li>
+<li>db_name ✔</li>
+<li>db_charset ✔</li>
+<li>db_collate ✔</li>
+<li>table_prefix ✔ (Thanks <a href="https://github.com/iandunn" target="_blank">@Ian Dunn</a> for 'wp-cli-rename-db-prefix' package)</li>
     </ul></li>
 <li>plugins ✖️</li>
 <li>themes ✖️</li>
