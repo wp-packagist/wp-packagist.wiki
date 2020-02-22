@@ -36,3 +36,23 @@ wp run admin --user_email=email@site.com
 
 > Login as a user with email=email@site.com in WordPress users table.
 
+
+#### Open Custom URL of WordPress
+
+```console
+wp run <slug>
+```
+
+For example, show `http://site.com/contact` in the browser
+
+```console
+wp run contact
+```
+
+show list of users orders pages in Woocommerce:
+
+```console
+wp run /my-account/orders/
+```
+
+> IN the Windows platform, if you add one slash in the first character slug `wp run /contact` and browser showed your current path instead of WordPress URL wrongly. You must add double slash `wp run //contact` or not add any slash `wp run contact` in the first character of your slug command.
