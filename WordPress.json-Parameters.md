@@ -245,6 +245,8 @@ Set the active theme in WordPress. value is the theme's directory name.
 "theme": "twentynineteen"
 ```
 
+> IF You want to active a custom theme in the installing process, First add in Themes parameter, then put the theme directory name in config.
+
 ### timezone
 
 Set the WordPress timezone.
