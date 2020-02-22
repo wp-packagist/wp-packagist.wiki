@@ -124,7 +124,8 @@
     },
     "commands": {
         "wp plugin delete hello": "wp-cli",
-        "wp plugin delete akismet": "wp-cli"
+        "wp plugin delete akismet": "wp-cli",
+        "wp post delete 1": "wp-cli"
     }
 }
 ```
