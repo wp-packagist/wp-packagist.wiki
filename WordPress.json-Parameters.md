@@ -624,6 +624,8 @@ If you want to only install the plugin and not activate automatically:
 }
 ```
 
+> You can use `wp pack help` command for getting information about any plugin in the WordPress Plugin directory.[Read More](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
+
 ### Install plugin from Custom Zip Url
 
 ```yaml
@@ -636,7 +638,16 @@ If you want to only install the plugin and not activate automatically:
 }
 ```
 
-> You can use `wp pack help` command for getting information about any plugin in the WordPress Plugin directory.[Read More](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
+- What is the plugin folder name when we install/update a plugin with a URL?
+In the example above, after installing the plugin with `https://site.com/plugin-file.zip` URL. WordPress Package Management set `plugin-slug` as the dir plugin name.
+
+For Example: 
+
+```console
+"plugins": {
+    "dir-name": "https://site.com/custom-plugin.zip"
+}
+```
 
 ## Themes
 
@@ -672,6 +683,8 @@ If you want to add the Custom version of a theme in WordPress:
 }
 ```
 
+> You can use `wp pack help` command for getting information about any theme in the WordPress theme directory.[Read More](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
+
 #### How to active a theme after adding to WordPress?
 The active theme defined in the `config` parameter at WordPress Package Management.[see](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters#theme)
 
@@ -683,7 +696,8 @@ The active theme defined in the `config` parameter at WordPress Package Manageme
 }
 ```
 
-> You can use `wp pack help` command for getting information about any theme in the WordPress theme directory.[Read More](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
+> Install the theme from `https://github.com/Automattic/_s/archive/master.zip` URL and set `my-theme` as theme dir name in WordPress.
+
 
 ## Commands
 
