@@ -695,6 +695,7 @@ The active theme defined in the `config` parameter at WordPress Package Manageme
     "wp plugin delete hello": "wp-cli",
     "wp plugin delete akismet": "wp-cli",
     "wp theme delete twentysixteen": "wp-cli",
+    "wp post delete 1": "wp-cli",
     "composer install": "wp-content/plugins/my-plugin-folder",
     "npm install": [
       "wp-content/themes/_s",
