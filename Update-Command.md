@@ -1,7 +1,7 @@
 > After Install WordPress with WordPress Package Management, You Can Apply changes in WordPress site on changes in WordPress Package Management parameters.
 
 ```console
-wp pack update
+wp update
 ```
 
 For example, if you want to change the language of the WordPress site from en_US to fa_IR.
@@ -52,7 +52,13 @@ Then run the command: `wp pack update`.
 <li>uploads ✔</li>
     </ul>
 </li>
-<li>mysql ✖️</li>
+<li>mysql  
+<ul>
+<li>wp-content ✔</li>
+<li>plugins ✔</li>
+<li>themes ✔</li>
+<li>uploads ✔</li>
+    </ul></li>
 <li>plugins ✖️</li>
 <li>themes ✖️</li>
 </ul>
