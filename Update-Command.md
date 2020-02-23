@@ -63,7 +63,7 @@ Then run the command: `wp pack update`.
 <li>table_prefix ✔ <span style="font-size:15px">(Thanks <a href="https://github.com/iandunn" target="_blank">@iandunn</a> for 'wp-cli-rename-db-prefix' package)</span></li>
     </ul></li>
 <li>plugins ✔</li>
-<li>themes ✖️</li>
+<li>themes ✔</li>
 </ul>
 
 > 'commands' parameter in wordpress.json file will not run again after `wp pack update`.
