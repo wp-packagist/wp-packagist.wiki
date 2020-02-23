@@ -4,7 +4,7 @@ Global variables have two main advantages:
 1) Information security is maintained in the package. Because there are no values like the other password in the wordpress.json file.
 2) Avoid duplicating data for use in different packages. For example, you do not need to enter `DB_HOST` values for each website you create with WordPress Package Management.
 
-### List Of Global Parameters in WordPress Package Management
+### List Of Global Parameters in the WordPress Package Management
 
 | name        	| description 	|
 |-------------	|-------------	|
@@ -16,13 +16,15 @@ Global variables have two main advantages:
 | admin_pass  	|       Set default password for Admin User in WordPress      	|
 | admin_user  	|       Set default Username(user_login) for Admin User in WordPress      	|
 | user_pass   	|       Set default password for WordPress Users that defined in `users` parameters.      	|
+| default_clone_role   	|       When you set a new role name in users parameter that not defined in the WordPress site.WP Package Management automatically clones a new role from this role option. default is `subscriber`    	|
+| auto_update   	|       When you set the version of the core/plugins/themes in the WP Package management to `latest` value.in the executing `wp update` command, all core/plugin/theme update to the last version automatically, if this option is enabled. default is `yes`. |
 
 ### How To set global parameters value
 
 We are Using `wp-cli-global-config-command` Package for setting global Parameters in WordPress Package Management.
 [Read More](https://github.com/wp-packagist/wp-cli-global-config-command)
 
-Documention: https://github.com/wp-packagist/wp-cli-global-config-command
+Documentation: https://github.com/wp-packagist/wp-cli-global-config-command
 
 For Example:
 
@@ -30,7 +32,7 @@ For Example:
 wp global-config set db_host localhost
 ```
 
-IF you want to set a global value in Local Config File (wp-cli.yml):
+IF you want to set a global value in the local config file (wp-cli.yml):
 
 ```console
 wp global-config set admin_user daniel --local
@@ -40,7 +42,7 @@ wp global-config set admin_user daniel --local
 wp global-config set admin_pass 123456789
 ```
 
-For Show All List Of global Parameters:
+For a show all list of global Parameters:
 
 ```console
 wp global-config list
