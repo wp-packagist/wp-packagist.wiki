@@ -17,7 +17,7 @@ Global variables have two main advantages:
 | admin_user  	|       Set default Username(user_login) for Admin User in WordPress      	|
 | user_pass   	|       Set default password for WordPress Users that defined in `users` parameters.      	|
 | default_clone_role   	|       When you set a new role name in users parameter that not defined in the WordPress site.WP Package Management automatically clones a new role from this role option. default is `subscriber`    	|
-| auto_update   	|       When you set the version of the core/plugins/themes in the WP Package management to `latest` value.in the executing `wp update` command, all core/plugin/theme update to the last version automatically, if this option is enabled. default is `yes`. |
+| auto_update   	|       When you set the version of the core/plugins/themes in the WP Package management to `latest` value.in the executing `wp update` command, all core/plugin/theme update to the last version automatically, if this option is enabled. default is `true`. |
 
 ### How To set global parameters value
 
