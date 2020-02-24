@@ -104,3 +104,7 @@ wp pack validate
 ```
 
 This Command Check wordpress.json file syntax and Parameters values according to WordPress Package Management [Structure](https://github.com/wp-packagist/wp-packagist/wiki/WordPress.json-Parameters).
+
+## Temporary File
+
+After installing WordPress with Package Management or after executing any `update` command, a source file is created in the `~/.wp-cli/packagist/` folder and `wordpress.lock` in current project directory. The basis for calculating the change in package parameters is to compare this file.
