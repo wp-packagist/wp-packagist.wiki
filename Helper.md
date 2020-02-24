@@ -107,4 +107,6 @@ This Command Check wordpress.json file syntax and Parameters values according to
 
 ## Temporary File
 
-After installing WordPress with Package Management or after executing any `update` command, a source file is created in the `~/.wp-cli/packagist/` folder and `wordpress.lock` in current project directory. The basis for calculating the change in package parameters is to compare this file.
+After installing WordPress with Package Management or after executing any `update` command, a source file is created in the `~/.wp-cli/packagist/` folder and `wordpress.lock` in the current project directory. The basis for calculating the change in package parameters is to compare this file.
+
+> WARNING: Don't remove `wordpress.lock` file in your project directory.
