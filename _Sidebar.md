@@ -36,3 +36,4 @@ Documentation:
 - [Remove Package File](https://github.com/wp-packagist/wp-packagist/wiki/Helper#remove-wordpress-package-file)
 - [Validation](https://github.com/wp-packagist/wp-packagist/wiki/Helper#validation)
 - [Show Package](https://github.com/wp-packagist/wp-packagist/wiki/Helper#show-package-file)
+- [Temporary File](https://github.com/wp-packagist/wp-packagist/wiki/Helper#temporary-file)
