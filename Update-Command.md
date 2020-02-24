@@ -27,6 +27,7 @@ Then run the command: `wp pack update`.
     <li>network <ul>
     <li>Convert single site to multi-site ✔</li>
     <li>Add/Update/Remove Blogs in multi-site ✖️</li>
+    <li>Subdomain ✔</li>
     <li>Convert Multi-site to Single Site ✖️</li>
     </ul></li>
     </ul>
