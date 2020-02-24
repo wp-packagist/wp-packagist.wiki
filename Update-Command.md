@@ -67,7 +67,7 @@ Then run the command: `wp pack update`.
 <li>db_name ✔</li>
 <li>db_charset ✔</li>
 <li>db_collate ✔</li>
-<li>table_prefix ✔ <span style="font-size:15px">(Thanks <a href="https://github.com/iandunn" target="_blank">@iandunn</a> for 'wp-cli-rename-db-prefix' package)</span></li>
+<li>table_prefix ✔ <span style="font-size:15px">(Thanks to <a href="https://github.com/iandunn" target="_blank">@iandunn</a> for 'wp-cli-rename-db-prefix' package)</span></li>
     </ul></li>
 <li>plugins ✔</li>
 <li>themes ✔</li>
