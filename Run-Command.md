@@ -36,7 +36,7 @@ wp run admin --user_email=email@site.com
 
 > Login as a user with email=email@site.com in WordPress users table.
 
-Thanks <a href="https://github.com/aaemnnosttv" target="_blank">@aaemnnosttv</a> for `wp-cli-login-command` package.
+ - Thanks <a href="https://github.com/aaemnnosttv" target="_blank">@aaemnnosttv</a> for `wp-cli-login-command` package.
 
 ### Open Custom URL of WordPress in browser
 
