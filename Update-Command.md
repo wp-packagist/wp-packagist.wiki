@@ -38,7 +38,7 @@ Then run the command: `wp pack update`.
 <li>xml-rpc ✔</li>
 <li>constant ✔</li>
 <li>options ✔</li>
-<li>permalink ✖️</li>
+<li>permalink ✔</li>
 <li>admin ✔</li>
 <li>users ✔</li>
 <li>emoji ✔</li>
