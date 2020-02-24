@@ -29,7 +29,10 @@ Then run the command: `wp pack update`.
   </li>
   <li>Config
     <ul>
-<li>url ✖️</li>
+<li>url  <ul>
+    <li>Single Site ✔</li>
+    <li>Multi-site ✖️</li>
+    </ul></li>
 <li>title ✔</li>
 <li>theme ✔</li>
 <li>timezone ✔</li>
