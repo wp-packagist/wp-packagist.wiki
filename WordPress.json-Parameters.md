@@ -166,7 +166,7 @@ For example, we want to create two blogs in WordPress multisite without subdomai
       ],
       "link": false,
       "cros": "*",
-      "header": ["Link, "X-Content-Type-Options"]
+      "header": ["Link", "X-Content-Type-Options"]
     },
     "cookie": "wpcookie_",
     "xml-rpc": false,
