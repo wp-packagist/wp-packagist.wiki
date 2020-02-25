@@ -278,12 +278,12 @@ If you want to change the WordPress REST API prefix URL, use `prefix` parameter.
 
 #### Disable Route
 
-If you want to disable all default endpoint for the `anonymous user` in WordPress REST API:
+If you want to disable all endpoints for the `anonymous user` in WordPress REST API:
 
 ```yaml
 "rest-api": {
       "prefix": "wp-json",
-      "disable": "default"
+      "disable": "all"
   }
 ```
 
