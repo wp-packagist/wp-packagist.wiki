@@ -26,6 +26,8 @@ Documentation:
 
 [Update Command](https://github.com/wp-packagist/wp-packagist/wiki/Update-Command)
 
+[Tools Command](https://github.com/wp-packagist/wp-packagist/wiki/Tools-Command)
+
 [Security](https://github.com/wp-packagist/wp-packagist/wiki/Security)
 
 [Helper](https://github.com/wp-packagist/wp-packagist/wiki/Helper)
