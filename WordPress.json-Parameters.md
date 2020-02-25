@@ -263,30 +263,24 @@ use `wp pack help` command. [read more](https://github.com/wp-packagist/wp-packa
 
 > WordPress REST API Configuration.
 
-If you want to disable WordPress REST API at all, only set `false` for the value.
-
-```yaml
-"rest-api": false
-```
-
 If you want to change the WordPress REST API prefix URL, use `prefix` parameter. for example, we change WordPress REST API URL from `http://site.com/wp-json/` to `http://site.com/api/`.
 
 ```yaml
 "rest-api": {
       "prefix": "api"
-    }
+ }
 ```
 
-If you want to disable all default endpoint in WordPress REST API:
+If you want to disable all default endpoint for the anonymous user in WordPress REST API:
 
 ```yaml
 "rest-api": {
       "prefix": "wp-json",
       "disable": "default"
-    }
+  }
 ```
 
-If you want to disable the custom list endpoint in WordPress REST API:
+If you want to disable the custom list endpoint for the anonymous user in WordPress REST API:
 
 ```yaml
 "rest-api": {
@@ -295,8 +289,17 @@ If you want to disable the custom list endpoint in WordPress REST API:
         "wp/v2/users",
         "wp/v2/media"
       ]
-    }
+  }
 ```
+
+If you want to disable WordPress REST API `at all`, only set `false` for the value.
+
+```yaml
+"rest-api": false
+```
+
+> WARNING: according to WordPress frequently asked questions in REST-API, You should not disable the REST API at all; doing so will break WordPress Admin functionality that depends on the API being active, ... [Read More](https://developer.wordpress.org/rest-api/frequently-asked-questions/#can-i-disable-the-rest-api) 
+
 
 ### cookie
 
