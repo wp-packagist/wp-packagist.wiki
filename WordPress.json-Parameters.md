@@ -163,7 +163,10 @@ For example, we want to create two blogs in WordPress multisite without subdomai
       "prefix": "wp-json",
       "disable": [
         "wp/v2/users"
-      ]
+      ],
+      "link": false,
+      "cros": "*",
+      "header": ["Link, "X-Content-Type-Options"]
     },
     "cookie": "wpcookie_",
     "xml-rpc": false,
@@ -263,6 +266,8 @@ use `wp pack help` command. [read more](https://github.com/wp-packagist/wp-packa
 
 > WordPress REST API Configuration.
 
+#### Perfix
+
 If you want to change the WordPress REST API prefix URL, use `prefix` parameter. for example, we change WordPress REST API URL from `http://site.com/wp-json/` to `http://site.com/api/`.
 
 ```yaml
@@ -271,7 +276,9 @@ If you want to change the WordPress REST API prefix URL, use `prefix` parameter.
  }
 ```
 
-If you want to disable all default endpoint for the anonymous user in WordPress REST API:
+#### Disable Route
+
+If you want to disable all default endpoint for the `anonymous user` in WordPress REST API:
 
 ```yaml
 "rest-api": {
@@ -292,7 +299,51 @@ If you want to disable the custom list endpoint for the anonymous user in WordPr
   }
 ```
 
-If you want to disable WordPress REST API `at all`, only set `false` for the value.
+#### Links
+
+IF you want to remove WordPress REST API links from <head> tag in your template, only set `false` for the `link` value.
+
+```yaml
+"rest-api": {
+      "prefix": "wp-json",
+      "link": false
+  }
+```
+
+#### Cross
+
+IF you want to allow access cross-origin for WordPress REST API, use the `cross` parameter.
+
+```yaml
+"rest-api": {
+      "prefix": "wp-json",
+      "cross": "*"
+  }
+```
+
+For multiple domain use array value:
+
+```yaml
+"rest-api": {
+      "prefix": "wp-json",
+      "cross": ["http://site.com", "https://google.com"]
+  }
+```
+
+#### Header
+
+IF you want to remove custom header requests from WordPress REST API, use the `header` parameter.
+
+```yaml
+"rest-api": {
+      "prefix": "wp-json",
+      "header": ["Links"]
+  }
+```
+
+#### Complete Disable REST API
+
+IF you want to complete disable WordPress REST API, only set `false` for the value.
 
 ```yaml
 "rest-api": false
