@@ -268,7 +268,7 @@ use `wp pack help` command. [read more](https://github.com/wp-packagist/wp-packa
 
 #### Perfix
 
-If you want to change the WordPress REST API prefix URL, use `prefix` parameter. for example, we change WordPress REST API URL from `http://site.com/wp-json/` to `http://site.com/api/`.
+If you want to change the WordPress REST API prefix URL, use the `prefix` parameter. for example, we change the WordPress REST API URL from `http://site.com/wp-json/` to `http://site.com/api/`.
 
 ```yaml
 "rest-api": {
@@ -301,7 +301,7 @@ If you want to disable the custom list endpoint for the anonymous user in WordPr
 
 #### Links
 
-IF you want to remove WordPress REST API links from <head> tag in your template, only set `false` for the `link` value.
+IF you want to remove WordPress REST API links from `<head>` tag in your template, only set `false` for the `link` value.
 
 ```yaml
 "rest-api": {
