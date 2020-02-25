@@ -224,7 +224,7 @@ For example, we want to create two blogs in WordPress multisite without subdomai
 }
 ```
 
-### url
+### URL
 
 WordPress Site URL with the protocol e.g. `https://site.com` or `http://localhost/wp`.
 
@@ -232,7 +232,7 @@ WordPress Site URL with the protocol e.g. `https://site.com` or `http://localhos
 "url": "http://site.com"
 ```
 
-### title
+### Title
 
 WordPress Site title.
 
@@ -240,7 +240,7 @@ WordPress Site title.
 "title": "my site title"
 ```
 
-### theme
+### Theme
 
 Set the active theme in WordPress. value is the theme's directory name.
 
@@ -250,7 +250,7 @@ Set the active theme in WordPress. value is the theme's directory name.
 
 > IF You want to active a custom theme in the installing process, First add in Themes parameter, then put the theme directory name in config.
 
-### timezone
+### Timezone
 
 Set the WordPress timezone.
 
@@ -352,7 +352,7 @@ IF you want to complete disable WordPress REST API, only set `false` for the val
 > WARNING: according to WordPress frequently asked questions in REST-API, You should not disable the REST API at all; doing so will break WordPress Admin functionality that depends on the API being active, ... [Read More](https://developer.wordpress.org/rest-api/frequently-asked-questions/#can-i-disable-the-rest-api) 
 
 
-### cookie
+### Cookie
 
 Set Prefix of the WordPress cookie. default is `wordpress`.
 
@@ -362,7 +362,7 @@ Set Prefix of the WordPress cookie. default is `wordpress`.
 "cookie": "wpcookie_",
 ```
 
-### xml-rpc
+### XML-RPC
 
 Enable/Disable XML-RPC in WordPress. This parameter is a boolean variable. default is `true`.
 
@@ -370,7 +370,7 @@ Enable/Disable XML-RPC in WordPress. This parameter is a boolean variable. defau
 "xml-rpc": false,
 ```
 
-### constant
+### Constant
 
 Working with PHP constant in wp-config.php file.
 
@@ -392,7 +392,7 @@ If you want to set a string value in the wp-config.php file:
 }
 ```
 
-### options
+### Options
 
 Working with WordPress Options table.
 
@@ -473,7 +473,7 @@ For example: `/%year%/%monthnum%/%postname%/`
 You can set the category or tag base Permalink structure in WordPress that are prefixes used in URLs for category and tag archives.
 Show example from WordPress Reference: https://wordpress.org/support/article/using-permalinks/#category-base-and-tag-base
 
-### admin
+### Admin
 
 WordPress Admin User information.
 
@@ -556,7 +556,7 @@ If we want to create two users:
   ]
 ```
 
-### emoji
+### Emoji
 
 Enable/Disable WordPress Emojis. This parameter is a boolean variable. default is `true`.
 
