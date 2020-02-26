@@ -812,3 +812,4 @@ You can also run a command in multiple dir:
 
 After installing, WordPress package management run `npm install` command in the `wp-content/themes/_s` and `wp-content/plugins/my-plugin-folder` dir.
 
+- Use the cross-platform [`wp pack tools`](https://github.com/wp-packagist/wp-packagist/wiki/Tools-Command) command to work on files like deleting or moving.
