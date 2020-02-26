@@ -66,7 +66,7 @@ wp pack tools find-replace-files-name wp-content/theme/my-theme --find=theme-nam
 
 You can also use multiple search-replace with a comma `,` in the top command.
 
-# Remove A File
+## Remove A File
 
 Use [`wp eval`](https://developer.wordpress.org/cli/commands/eval/) command in the WP-CLI.
 
@@ -76,7 +76,7 @@ Remove `/wp-content/my-plugin/composer.lock` file:
 wp eval '@unlink(getcwd()."/wp-content/my-plugin/composer.lock");'
 ```
 
-# Make a Directory
+## Make a Directory
 
 ```console
 wp eval '@unlink(getcwd()."/wp-content/plugins/new-plugin");'
