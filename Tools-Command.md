@@ -34,10 +34,10 @@ Change `PLUGIN_NAME_` to `MY_PLUGIN_` in the all php files in the wp-content/plu
 wp pack tools find-replace-files wp-content/plugins/my-plugin --find=PLUGIN_NAME_ --replace=MY_PLUGIN_
 ```
 
-Change `NAME_` to `PLUGIN_` and `var` to `let` in the all js files in the wp-content/plugins/my-plugin dir:
+Change `NAME_` to `PLUGIN_` and `var` to `let` in the all js and php files in the wp-content/plugins/my-plugin dir:
 
 ```
-wp pack tools find-replace-files wp-content/plugins/my-plugin --find=NAME_,var --replace=PLUGIN_,let --extension=js
+wp pack tools find-replace-files wp-content/plugins/my-plugin --find=NAME_,var --replace=PLUGIN_,let --extension=php,js
 ```
 
 ## Rename File and Folders
