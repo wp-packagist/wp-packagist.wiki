@@ -130,7 +130,7 @@
 }
 ```
 
-## Start Your Own Theme/Plugin Boilerplate for Developer
+## Start Your Own Plugin Boilerplate for Developer
 
 ```yml
 {
@@ -179,8 +179,8 @@
     },
     "plugins": {
         "query-monitor": "latest",
-        "wp-plugin": {
-            "url": "https://github.com/mehrshaddarzi/wp-plugin/archive/master.zip",
+        "wp-user-panel": {
+            "url": "https://github.com/mehrshaddarzi/WordPress-Plugin-Boilerplate/archive/master.zip",
             "activate": false
         }
     },
@@ -188,11 +188,10 @@
         "astra": "latest"
     },
     "commands": {
-        "composer install": "wp-content/plugins/wp-plugin",
         "wp plugin delete hello": "wp-cli",
         "wp plugin delete akismet": "wp-cli",
-        "wp theme delete twentynineteen": "wp-cli",
-        "wp theme delete twentytwenty": "wp-cli"
+        "wp pack tools find-replace-files-name wp-content/plugins/wp-user-panel --find=plugin-name --replace=wp-user-panel --extension=php,js,css": "wp-cli",
+        "wp pack tools find-replace-files wp-content/plugins/wp-user-panel --find=PLUGIN_NAME_,Plugin_Name,plugin-name,plugin_name --replace=WP_USER_PANEL_,WP_User_Panel,wp-user-panel,wp_user_panel --extension=php,js,css": "wp-cli"
     }
 }
 ```
