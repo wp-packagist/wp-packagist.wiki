@@ -79,6 +79,6 @@ wp eval '@unlink(getcwd()."/wp-content/my-plugin/composer.lock");'
 ## Make a Directory
 
 ```console
-wp eval '@unlink(getcwd()."/wp-content/plugins/new-plugin");'
+wp eval 'mkdir(getcwd()."/wp-content/plugins/new-plugin");'
 ```
 
