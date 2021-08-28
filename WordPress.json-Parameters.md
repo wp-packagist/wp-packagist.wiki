@@ -388,7 +388,7 @@ If you want to set a string value in the wp-config.php file:
 ```yaml
 "constant": {
       "MY_CONSTANT_NAME": "'value'",
-      "CUSTOM_USER_TABLE": "$table_prefix.'my_users'"
+      "CUSTOM_USER_TABLE": "$table_prefix.'users'"
 }
 ```
 
